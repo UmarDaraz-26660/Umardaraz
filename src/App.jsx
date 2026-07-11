@@ -1,0 +1,24 @@
+import { Routes, Route } from "react-router-dom";
+import HomePage from "./pages/HomePage.jsx";
+import LeadGenAI from "./pages/LeadGenAI.jsx";
+import PizzaGharPOS from "./pages/PizzaGharPOS.jsx";
+import QuranLearn from "./pages/QuranLearn.jsx";
+import NotFound from "./pages/NotFound.jsx";
+import ScrollToTop from "./components/ScrollToTop.jsx";
+import WhatsAppButton from "./components/WhatsAppButton.jsx";
+
+export default function App() {
+  return (
+    <>
+      <ScrollToTop />
+      <WhatsAppButton />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/projects/leadgen-ai" element={<LeadGenAI />} />
+        <Route path="/projects/pizzaghar-pos" element={<PizzaGharPOS />} />
+        <Route path="/projects/quran-learn" element={<QuranLearn />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </>
+  );
+}

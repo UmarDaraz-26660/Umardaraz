@@ -1,0 +1,425 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* -- Blueprint theme -- */
+@theme {
+  --color-bg: #0a1420;
+  --color-surface: #0f1e30;
+  --color-surface-hover: #142840;
+  --color-border: #1e3a52;
+  --color-accent: #22d3ee;
+  --color-accent-dim: #0e7f96;
+  --color-coral: #ff6b4a;
+  --color-live: #4ade80;
+  --color-text: #eaf2f8;
+  --color-muted: #7c96ad;
+  --color-muted-2: #4a6278;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden; /* prevents horizontal scroll from blobs / absolute elements */
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+* {
+  scrollbar-color: var(--color-border) var(--color-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* blueprint grid background */
+.blueprint-grid {
+  background-image:
+    linear-gradient(rgba(34, 211, 238, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Vignette overlay to fade the grid at edges */
+.blueprint-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 40%, var(--color-bg) 80%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* corner registration marks, a recurring blueprint motif */
+.corner-marks {
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.corner-marks::before,
+.corner-marks::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid var(--color-accent);
+  opacity: 0.6;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.corner-marks::before {
+  top: -1px;
+  left: -1px;
+  border-right: none;
+  border-bottom: none;
+}
+.corner-marks::after {
+  bottom: -1px;
+  right: -1px;
+  border-left: none;
+  border-top: none;
+}
+
+/* Interactive corner brackets expansion on hover */
+.corner-marks-hover:hover::before,
+.project-card-hover:hover .corner-marks::before {
+  transform: translate(-4px, -4px);
+  border-color: var(--color-coral);
+  opacity: 1;
+}
+.corner-marks-hover:hover::after,
+.project-card-hover:hover .corner-marks::after {
+  transform: translate(4px, 4px);
+  border-color: var(--color-coral);
+  opacity: 1;
+}
+
+/* ── Animations ── */
+
+@keyframes scroll-log {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-scroll {
+  animation: scroll-log 18s linear infinite;
+  width: max-content;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+/* Hero blob glow animation */
+@keyframes blob {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+  25% {
+    transform: translate(8px, -12px) scale(1.05);
+    border-radius: 40% 60% 70% 30% / 40% 70% 30% 60%;
+  }
+  50% {
+    transform: translate(-6px, 10px) scale(0.95);
+    border-radius: 50% 50% 40% 60% / 30% 60% 40% 70%;
+  }
+  75% {
+    transform: translate(10px, 4px) scale(1.03);
+    border-radius: 30% 70% 60% 40% / 50% 40% 60% 50%;
+  }
+}
+
+.animate-blob {
+  animation: blob 8s ease-in-out infinite;
+}
+
+/* Laser Scanning Line Animation */
+@keyframes scanning {
+  0% {
+    top: -2%;
+    opacity: 0;
+  }
+  5% {
+    opacity: 0.8;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 0.8;
+  }
+  100% {
+    top: 102%;
+    opacity: 0;
+  }
+}
+
+.scanner-line {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent 5%, var(--color-accent) 50%, transparent 95%);
+  box-shadow: 0 0 10px var(--color-accent), 0 0 20px var(--color-accent);
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Skill tag hover */
+.skill-tag {
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+.skill-tag:hover {
+  border-color: var(--color-accent-dim);
+  color: var(--color-accent);
+  background-color: rgba(34, 211, 238, 0.06);
+}
+
+/* Card hover glow */
+.project-card-hover {
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.project-card-hover:hover {
+  box-shadow: 0 0 0 1px var(--color-accent-dim), 0 8px 32px rgba(34, 211, 238, 0.08);
+  border-color: var(--color-accent-dim) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scroll,
+  .pulse-dot,
+  .animate-blob,
+  .scanner-line {
+    animation: none;
+    opacity: 0 !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ── WhatsApp Floating Button ── */
+@keyframes wa-ring {
+  0%   { transform: scale(1);   opacity: 0.6; }
+  70%  { transform: scale(1.5); opacity: 0; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* Base (mobile-first: ~44px) */
+.whatsapp-fab {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* fluid size: 44px on small screens → 56px on large */
+  width:  clamp(44px, 6vw, 56px);
+  height: clamp(44px, 6vw, 56px);
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.45);
+  text-decoration: none;
+  touch-action: manipulation;   /* better tap responsiveness on mobile */
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.25s ease;
+}
+
+/* Fluid icon size */
+.whatsapp-fab svg {
+  width:  clamp(22px, 3.2vw, 28px);
+  height: clamp(22px, 3.2vw, 28px);
+  flex-shrink: 0;
+}
+
+/* Pulse ring */
+.whatsapp-fab::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #25d366;
+  animation: wa-ring 2s ease-out infinite;
+  z-index: -1;
+}
+
+.whatsapp-fab:hover,
+.whatsapp-fab:focus-visible {
+  transform: scale(1.12);
+  box-shadow: 0 6px 28px rgba(37, 211, 102, 0.6);
+}
+
+/* ── Tooltip ── */
+.whatsapp-fab-tooltip {
+  position: absolute;
+  left: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(calc(-50% + 4px));
+  white-space: nowrap;
+  background: #111827;
+  color: #f9fafb;
+  font-family: var(--font-body);
+  font-size: clamp(0.68rem, 1.4vw, 0.78rem);
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.08);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+
+.whatsapp-fab-tooltip::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 5px solid transparent;
+  border-right-color: #111827;
+}
+
+/* Show tooltip on hover (desktop) */
+@media (hover: hover) {
+  .whatsapp-fab:hover .whatsapp-fab-tooltip {
+    opacity: 1;
+    transform: translateY(-50%);
+    pointer-events: auto;
+  }
+}
+
+/* Tablet (≥ 640px) */
+@media (min-width: 640px) {
+  .whatsapp-fab {
+    bottom: 24px;
+    left: 24px;
+  }
+}
+
+/* Desktop (≥ 1024px) */
+@media (min-width: 1024px) {
+  .whatsapp-fab {
+    bottom: 32px;
+    left: 32px;
+  }
+}
+
+/* Hide tooltip on very small screens where it would overflow */
+@media (max-width: 360px) {
+  .whatsapp-fab-tooltip {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-fab::before {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
