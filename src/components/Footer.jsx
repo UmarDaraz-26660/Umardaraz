@@ -62,7 +62,7 @@ export default function Footer() {
           style={{ borderColor: "var(--color-border)", color: "var(--color-muted-2)" }}
         >
           <span>© {new Date().getFullYear()} {profile.name}</span>
-          <span>Built with React + Vite + Tailwind CSS</span>
+          <span>Built with Love By Umar Daraz</span>
         </div>
       </div>
     </footer>
