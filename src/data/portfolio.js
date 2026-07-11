@@ -56,7 +56,7 @@ export const deployLog = [
   { target: "raizahmedmuhammadtechnicalservicesllc.com", host: "cPanel", status: "live" },
   // { target: "edenfoodsheadoffice.com", host: "cPanel", status: "live" },
   // { target: "mapleleaffoodscanada.com", host: "cPanel", status: "live" },
-  // { target: "mapleleaffoodservices.com", host: "cPanel", status: "live" },
+  { target: "umardaraz.vercel.app", host: "vercel", status: "live" },
   { target: "leadgen-ai", host: "Vercel + Railway", status: "live" },
   { target: "PAK DECORES", host: "Vercel", status: "live" },
 ];
@@ -163,22 +163,7 @@ export const projects = [
 
 
 
-  // {
-  //   slug: "maple-leaf-foods",
-  //   name: "Maple Leaf Foods Canada",
-  //   image: "/images/maple-leaf-foods.png",
-  //   type: "Business Website",
-  //   tagline: "Product-showcase site built for a Canadian food brand.",
-  //   stack: ["React.js"],
-  //   live: "https://mapleleaffoodscanada.com",
-  //   hasCaseStudy: false,
-  //   summary:
-  //     "Designed and built a business website focused on product showcasing and user engagement for a Canadian food brand.",
-  //   points: [
-  //     "Optimized performance and ensured consistent cross-device compatibility across desktop and mobile viewports.",
-  //     "Implemented clean, brand-aligned UI with intuitive navigation and fast page load times.",
-  //   ],
-  // },
+
 
 
 
@@ -199,6 +184,36 @@ export const projects = [
     "Optimized page performance and navigation for a smooth browsing experience.",
   ],
 },
+
+
+
+
+
+
+
+
+
+
+
+
+ {
+  slug: "personal-portfolio",
+  name: "Personal Developer Portfolio",
+  image: "/images/portfolio.png",
+  type: "Portfolio Website",
+  tagline: "A premium dark-mode developer portfolio built with React and Framer Motion.",
+  stack: ["React.js", "Vite", "Tailwind CSS", "Framer Motion"],
+  live: "https://umardaraz.vercel.app/",
+  hasCaseStudy: false,
+  summary:
+    "Designed and developed a fully responsive personal portfolio SPA showcasing projects, skills, and experience with advanced animations and a developer-themed aesthetic.",
+  points: [
+    "Built a multi-route SPA using React Router v6 with dedicated case study pages for three production projects.",
+    "Engineered advanced UI interactions including a 3D tilt hero with mouse-tracking, laser scanner effect, and scroll-triggered reveal animations using Framer Motion.",
+    "Optimized performance through lazy loading, image optimization, and a scalable CSS variable design system for consistent dark-mode theming.",
+  ],
+},
+
 
 
 ];
