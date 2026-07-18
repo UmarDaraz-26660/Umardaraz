@@ -12,7 +12,7 @@ export default function Experience() {
           <Eyebrow>02 — experience</Eyebrow>
         </Reveal>
         <Reveal direction="up" delay={50} type="spring">
-          <h2 className="font-display font-semibold text-2xl sm:text-3xl md:text-4xl mb-10 sm:mb-14 tracking-tight">
+          <h2 className="text-section-title mb-10 sm:mb-14">
             Work history
           </h2>
         </Reveal>
@@ -41,13 +41,13 @@ export default function Experience() {
               />
 
               <Reveal direction="right" delay={i * 120} type="spring">
-                <div className="font-mono text-xs mb-1.5 sm:mb-2 ml-5 " style={{ color: "var(--color-accent)" }}>
+                <div className="font-display text-caption mb-1.5 sm:mb-2 ml-5" style={{ color: "var(--color-accent)" }}>
                   {job.period}
                 </div>
 
-                <h3 className="font-display font-semibold text-lg sm:text-xl mb-1">{job.role}</h3>
+                <h3 className="text-case-heading mb-1">{job.role}</h3>
 
-                <p className="text-xs sm:text-sm mb-3 sm:mb-4 flex items-center gap-1.5" style={{ color: "var(--color-muted-2)" }}>
+                <p className="text-small-text mb-3 sm:mb-4 flex items-center gap-1.5 font-semibold" style={{ color: "var(--color-muted-2)" }}>
                   {job.companyUrl ? (
                     <a
                       href={job.companyUrl}
@@ -71,7 +71,7 @@ export default function Experience() {
                       whileInView={{ opacity: 1, x: 0 }}
                       viewport={{ once: true }}
                       transition={{ duration: 0.4, delay: i * 0.12 + pIndex * 0.05 }}
-                      className="flex gap-2 sm:gap-3 text-xs sm:text-sm leading-relaxed"
+                      className="flex gap-2 sm:gap-3 text-small-text"
                       style={{ color: "var(--color-muted)" }}
                     >
                       <span className="shrink-0 mt-0.5" style={{ color: "var(--color-accent)" }}>▸</span>

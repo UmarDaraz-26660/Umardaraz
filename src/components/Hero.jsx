@@ -62,7 +62,7 @@ export default function Hero() {
           {/* Status badge */}
           <motion.div
             variants={item}
-            className="inline-flex items-center gap-2 font-mono text-xs px-3 py-2 rounded border mb-6"
+            className="inline-flex items-center gap-2 text-caption px-3 py-2 rounded border mb-6"
             style={{
               borderColor: "var(--color-accent-dim)",
               color: "var(--color-muted)",
@@ -76,7 +76,7 @@ export default function Hero() {
           {/* Name */}
           <motion.h1
             variants={item}
-            className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight mb-4"
+            className="text-hero-name mb-4"
           >
             {profile.name.split("").map((char, index) => (
               <motion.span
@@ -92,7 +92,7 @@ export default function Hero() {
 
           <motion.h2
             variants={item}
-            className="text-base sm:text-xl md:text-2xl mb-3"
+            className="text-hero-subtitle mb-3"
           >
             {profile.title}
             <span style={{ color: "var(--color-muted)" }}> · {profile.subtitle}</span>
@@ -101,7 +101,7 @@ export default function Hero() {
           {/* Location */}
           <motion.div
             variants={item}
-            className="flex items-center justify-center lg:justify-start gap-1.5 font-mono text-xs mb-5"
+            className="flex items-center justify-center lg:justify-start gap-1.5 text-caption mb-5"
             style={{ color: "var(--color-muted-2)" }}
           >
             <MapPin size={12} />
@@ -110,7 +110,7 @@ export default function Hero() {
 
           <motion.p
             variants={item}
-            className="text-sm sm:text-base md:text-lg max-w-xl mx-auto lg:mx-0 leading-7 sm:leading-8 mb-8"
+            className="text-body-text max-w-xl mx-auto lg:mx-0 mb-8"
             style={{ color: "var(--color-muted)" }}
           >
             {profile.tagline}
@@ -120,7 +120,7 @@ export default function Hero() {
             <a
               href={profile.resumeFile}
               download
-              className="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded font-medium text-sm sm:text-base transition-all hover:scale-105 hover:brightness-110 active:scale-95"
+              className="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded text-button transition-all hover:scale-105 hover:brightness-110 active:scale-95"
               style={{ background: "var(--color-coral)", color: "#081018" }}
             >
               <Download size={16} />
@@ -128,7 +128,7 @@ export default function Hero() {
             </a>
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded border text-sm sm:text-base transition hover:bg-[var(--color-surface-hover)] active:scale-95"
+              className="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded border text-button transition hover:bg-[var(--color-surface-hover)] active:scale-95"
               style={{ borderColor: "var(--color-border)", color: "var(--color-text)" }}
             >
               <Mail size={16} />

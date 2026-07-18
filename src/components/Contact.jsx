@@ -44,12 +44,12 @@ export default function Contact() {
           <Eyebrow>06 — contact</Eyebrow>
         </Reveal>
         <Reveal direction="up" delay={50} type="spring">
-          <h2 className="font-display font-semibold text-2xl sm:text-3xl md:text-5xl mb-4 sm:mb-6 tracking-tight">
+          <h2 className="text-section-title mb-4 sm:mb-6">
             Let's build something.
           </h2>
         </Reveal>
         <Reveal direction="up" delay={100} type="spring">
-          <p className="max-w-lg mb-10 sm:mb-14 text-base sm:text-lg leading-relaxed" style={{ color: "var(--color-muted)" }}>
+          <p className="text-body-text max-w-lg mb-10 sm:mb-14" style={{ color: "var(--color-muted)" }}>
             Open to full-time roles and freelance projects. If you've got something to ship, I'd
             like to hear about it.
           </p>
@@ -62,7 +62,7 @@ export default function Contact() {
             whileTap={{ scale: 0.95 }}
             transition={{ type: "spring", stiffness: 350, damping: 12 }}
             href={`mailto:${profile.email}`}
-            className="inline-flex items-center gap-2 sm:gap-3 px-5 sm:px-8 py-3 sm:py-4 rounded font-semibold text-base sm:text-lg mb-10 sm:mb-14 transition-all hover:brightness-110"
+            className="inline-flex items-center gap-2 sm:gap-3 px-5 sm:px-8 py-3 sm:py-4 rounded text-button mb-10 sm:mb-14 transition-all hover:brightness-110"
             style={{ background: "var(--color-coral)", color: "#081018", boxShadow: "0 10px 30px rgba(255,107,74,0.15)" }}
           >
             <Mail size={18} />
@@ -96,16 +96,16 @@ export default function Contact() {
                   <Icon size={16} />
                 </div>
                 <div className="min-w-0">
-                  <div className="font-mono text-[10px] sm:text-xs mb-0.5" style={{ color: "var(--color-muted-2)" }}>
+                  <div className="text-caption mb-0.5 font-semibold" style={{ color: "var(--color-muted-2)" }}>
                     {label}
                   </div>
                   <div
-                    className="text-xs sm:text-sm font-medium truncate group-hover:text-[var(--color-accent)] transition-colors duration-300"
+                    className="text-small-text font-semibold truncate group-hover:text-[var(--color-accent)] transition-colors duration-300"
                     style={{ color: "var(--color-text)" }}
                   >
                     {value}
                   </div>
-                  <div className="font-mono text-[10px] sm:text-xs mt-0.5" style={{ color: "var(--color-muted-2)" }}>
+                  <div className="text-caption mt-0.5" style={{ color: "var(--color-muted-2)" }}>
                     {description}
                   </div>
                 </div>

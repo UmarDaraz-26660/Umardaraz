@@ -68,12 +68,12 @@ export default function Nav() {
       }}
     >
       <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href={buildHref("#top")} className="font-display font-semibold text-lg tracking-tight">
+        <a href={buildHref("#top")} className="text-navigation tracking-tight">
           UD<span style={{ color: "var(--color-accent)" }}>.</span>
         </a>
 
         {/* Desktop nav links */}
-        <ul className="hidden md:flex items-center gap-8 font-mono text-sm" style={{ color: "var(--color-muted)" }}>
+        <ul className="hidden md:flex items-center gap-8 text-navigation" style={{ color: "var(--color-muted)" }}>
           {links.map((l) => {
             const sectionId = l.href.slice(1);
             const isActive = isHome && activeSection === sectionId;
@@ -130,7 +130,7 @@ export default function Nav() {
           <a
             href={profile.resumeFile}
             download
-            className="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded border transition hover:bg-[var(--color-surface-hover)]"
+            className="inline-flex items-center gap-1.5 text-navigation px-3 py-1.5 rounded border transition hover:bg-[var(--color-surface-hover)]"
             style={{ borderColor: "var(--color-border)", color: "var(--color-muted)" }}
           >
             <Download size={13} />
@@ -158,7 +158,7 @@ export default function Nav() {
           className="md:hidden px-6 pb-6 border-b overflow-hidden"
           style={{ backgroundColor: "var(--color-bg)", borderColor: "var(--color-border)" }}
         >
-          <ul className="flex flex-col gap-4 font-mono text-sm pt-4" style={{ color: "var(--color-muted)" }}>
+          <ul className="flex flex-col gap-4 text-navigation pt-4" style={{ color: "var(--color-muted)" }}>
             {links.map((l) => (
               <li key={l.href}>
                 <a href={buildHref(l.href)} onClick={() => setOpen(false)} className="hover:text-[var(--color-text)] transition-colors">
@@ -178,7 +178,7 @@ export default function Nav() {
               href={profile.resumeFile}
               download
               onClick={() => setOpen(false)}
-              className="ml-auto inline-flex items-center gap-1.5 px-4 py-2 rounded font-medium text-sm transition hover:brightness-110"
+              className="ml-auto inline-flex items-center gap-1.5 px-4 py-2 rounded text-navigation transition hover:brightness-110"
               style={{ background: "var(--color-coral)", color: "#081018" }}
             >
               <Download size={14} />

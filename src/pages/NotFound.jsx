@@ -15,17 +15,17 @@ export default function NotFound() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="text-center max-w-sm sm:max-w-lg w-full relative z-10"
         >
-          <p className="font-mono text-xs mb-4" style={{ color: "var(--color-accent)" }}>
+          <p className="font-display text-caption font-semibold mb-4" style={{ color: "var(--color-accent)" }}>
             § 404 — not found
           </p>
           <h1
-            className="font-display font-bold text-7xl sm:text-8xl mb-5 sm:mb-6"
+            className="text-hero-name mb-5 sm:mb-6"
             style={{ color: "var(--color-text)" }}
           >
             404
           </h1>
           <p
-            className="text-sm sm:text-lg mb-8 sm:mb-10 leading-relaxed"
+            className="text-body-text mb-8 sm:mb-10"
             style={{ color: "var(--color-muted)" }}
           >
             This page doesn't exist. Maybe it was deployed elsewhere, or the URL is wrong.
@@ -33,7 +33,7 @@ export default function NotFound() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
             <Link
               to="/"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded font-medium text-sm sm:text-base transition-all hover:scale-105 active:scale-95"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded text-button transition-all hover:scale-105 active:scale-95"
               style={{ background: "var(--color-coral)", color: "#081018" }}
             >
               <Home size={16} />
@@ -41,7 +41,7 @@ export default function NotFound() {
             </Link>
             <button
               onClick={() => window.history.back()}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded border text-sm sm:text-base transition hover:bg-[var(--color-surface-hover)] active:scale-95"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded border text-button transition hover:bg-[var(--color-surface-hover)] active:scale-95"
               style={{ borderColor: "var(--color-border)", color: "var(--color-text)" }}
             >
               <ArrowLeft size={16} />

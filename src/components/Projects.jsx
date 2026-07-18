@@ -11,12 +11,12 @@ export default function Projects() {
           <Eyebrow>03 — projects</Eyebrow>
         </Reveal>
         <Reveal delay={60}>
-          <h2 className="font-display font-semibold text-2xl sm:text-3xl md:text-4xl mb-4 tracking-tight">
+          <h2 className="text-section-title mb-4">
             Things I've shipped
           </h2>
         </Reveal>
         <Reveal delay={100}>
-          <p className="max-w-xl mb-10 sm:mb-14 text-sm sm:text-base" style={{ color: "var(--color-muted)" }}>
+          <p className="text-body-text max-w-xl mb-10 sm:mb-14" style={{ color: "var(--color-muted)" }}>
             {projects.length} production applications — click a card to preview, or read the full case
             study for the flagship builds.
           </p>

@@ -8,7 +8,7 @@ export default function Eyebrow({ children }) {
         whileInView={{ opacity: 1, scale: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ type: "spring", stiffness: 100, damping: 10 }}
-        className="font-mono text-xs tracking-[0.2em] uppercase px-2.5 py-1 border rounded-sm"
+        className="font-display text-caption tracking-[0.2em] uppercase px-2.5 py-1 border rounded-sm font-semibold"
         style={{
           color: "var(--color-accent)",
           borderColor: "var(--color-accent-dim)",

@@ -29,7 +29,7 @@ export default function ProjectCard({ project }) {
           <div className="w-full h-full flex items-center justify-center" style={{ backgroundColor: "var(--color-surface)" }}>
             <div className="flex flex-col items-center gap-2" style={{ color: "var(--color-muted-2)" }}>
               <ImageIcon size={28} strokeWidth={1.5} />
-              <span className="font-mono text-xs text-center px-2">screenshot — {project.name}</span>
+              <span className="text-caption text-center px-2">screenshot — {project.name}</span>
             </div>
           </div>
         )}
@@ -38,13 +38,13 @@ export default function ProjectCard({ project }) {
       <div className="p-4 sm:p-6 flex flex-col flex-1">
         {/* Header: title + badge */}
         <div className="flex items-start justify-between gap-3 mb-2">
-          <h3 className="font-display font-semibold text-base sm:text-xl group-hover:text-[var(--color-accent)] transition-colors duration-300 leading-tight">
+          <h3 className="text-card-title group-hover:text-[var(--color-accent)] transition-colors duration-300">
             {project.name}
           </h3>
           <div className="flex items-center gap-2 shrink-0">
             {project.live && (
               <span
-                className="flex items-center gap-1 px-2 py-0.5 rounded-sm text-[9px] sm:text-[10px] font-mono"
+                className="flex items-center gap-1 px-2 py-0.5 rounded-sm text-caption font-semibold"
                 style={{ backgroundColor: "rgba(74,222,128,0.12)", color: "var(--color-live)" }}
               >
                 <span className="w-1.5 h-1.5 rounded-full pulse-dot" style={{ backgroundColor: "var(--color-live)" }} />
@@ -53,7 +53,7 @@ export default function ProjectCard({ project }) {
             )}
             {!project.live && project.github && (
               <span
-                className="flex items-center gap-1 px-2 py-0.5 rounded-sm text-[9px] sm:text-[10px] font-mono"
+                className="flex items-center gap-1 px-2 py-0.5 rounded-sm text-caption font-semibold"
                 style={{ backgroundColor: "rgba(34,211,238,0.10)", color: "var(--color-accent)" }}
               >
                 open source
@@ -63,12 +63,12 @@ export default function ProjectCard({ project }) {
         </div>
 
         {/* Type */}
-        <p className="font-mono text-[10px] sm:text-xs mb-2 sm:mb-3" style={{ color: "var(--color-accent)" }}>
+        <p className="text-caption mb-2 sm:mb-3 font-semibold" style={{ color: "var(--color-accent)" }}>
           {project.type}
         </p>
 
         {/* Tagline */}
-        <p className="text-xs sm:text-sm mb-3 sm:mb-4 leading-relaxed" style={{ color: "var(--color-muted)" }}>
+        <p className="text-small-text mb-3 sm:mb-4" style={{ color: "var(--color-muted)" }}>
           {project.tagline}
         </p>
 
@@ -77,7 +77,7 @@ export default function ProjectCard({ project }) {
           {project.stack.map((s) => (
             <span
               key={s}
-              className="font-mono text-[10px] sm:text-[11px] px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-sm border transition-colors duration-300 group-hover:border-[var(--color-accent-dim)] group-hover:text-[var(--color-text)]"
+              className="text-caption px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-sm border transition-colors duration-300 group-hover:border-[var(--color-accent-dim)] group-hover:text-[var(--color-text)] font-semibold"
               style={{ borderColor: "var(--color-border)", color: "var(--color-muted)" }}
             >
               {s}
@@ -91,12 +91,12 @@ export default function ProjectCard({ project }) {
           style={{ gridTemplateRows: open ? "1fr" : "0fr" }}
         >
           <div className="overflow-hidden">
-            <p className="text-xs sm:text-sm leading-relaxed mb-3 sm:mb-4" style={{ color: "var(--color-muted)" }}>
+            <p className="text-small-text mb-3 sm:mb-4" style={{ color: "var(--color-muted)" }}>
               {project.summary}
             </p>
             <ul className="space-y-1.5 sm:space-y-2 mb-4 sm:mb-5">
               {project.points.map((p) => (
-                <li key={p} className="flex gap-2 sm:gap-3 text-xs sm:text-sm leading-relaxed" style={{ color: "var(--color-muted)" }}>
+                <li key={p} className="flex gap-2 sm:gap-3 text-small-text" style={{ color: "var(--color-muted)" }}>
                   <span className="shrink-0 mt-0.5" style={{ color: "var(--color-accent)" }}>▸</span>
                   <span>{p}</span>
                 </li>
@@ -110,7 +110,7 @@ export default function ProjectCard({ project }) {
           <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-2">
             <button
               onClick={() => setOpen((o) => !o)}
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium transition-colors hover:text-[var(--color-accent)] cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-button transition-colors hover:text-[var(--color-accent)] cursor-pointer"
               style={{ color: "var(--color-muted)" }}
             >
               {open ? "Show less" : "Quick preview"}
@@ -124,7 +124,7 @@ export default function ProjectCard({ project }) {
             {project.hasCaseStudy && (
               <Link
                 to={`/projects/${project.slug}`}
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-sm transition-all hover:brightness-110 active:scale-95"
+                className="inline-flex items-center gap-1.5 text-button px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-sm transition-all hover:brightness-110 active:scale-95"
                 style={{ backgroundColor: "var(--color-coral)", color: "#0a1420" }}
               >
                 <FileText size={12} />
@@ -140,7 +140,7 @@ export default function ProjectCard({ project }) {
                   href={project.live}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium transition-colors hover:text-[var(--color-accent)]"
+                  className="inline-flex items-center gap-1.5 text-button transition-colors hover:text-[var(--color-accent)]"
                   style={{ color: "var(--color-muted)" }}
                 >
                   <ExternalLink size={12} />
@@ -152,7 +152,7 @@ export default function ProjectCard({ project }) {
                   href={project.github}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium transition-colors hover:text-[var(--color-accent)]"
+                  className="inline-flex items-center gap-1.5 text-button transition-colors hover:text-[var(--color-accent)]"
                   style={{ color: "var(--color-muted)" }}
                 >
                   <GithubIcon size={12} />

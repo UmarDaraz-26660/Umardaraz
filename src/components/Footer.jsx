@@ -9,7 +9,7 @@ export default function Footer() {
         {/* Top row — stacks on very small screens */}
         <div className="flex flex-col sm:flex-row sm:flex-wrap items-center sm:justify-between gap-4 sm:gap-6 mb-6">
           {/* Brand */}
-          <a href="#top" className="font-display font-semibold text-lg tracking-tight">
+          <a href="#top" className="text-navigation tracking-tight">
             UD<span style={{ color: "var(--color-accent)" }}>.</span>
           </a>
 
@@ -48,7 +48,7 @@ export default function Footer() {
           {/* Back to top */}
           <a
             href="#top"
-            className="inline-flex items-center gap-1.5 font-mono text-xs transition-colors hover:text-[var(--color-accent)]"
+            className="inline-flex items-center gap-1.5 text-navigation transition-colors hover:text-[var(--color-accent)]"
             style={{ color: "var(--color-muted-2)" }}
           >
             Back to top
@@ -58,7 +58,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div
-          className="flex flex-col sm:flex-row sm:flex-wrap items-center sm:justify-between gap-1 sm:gap-2 pt-5 sm:pt-6 border-t font-mono text-xs text-center"
+          className="flex flex-col sm:flex-row sm:flex-wrap items-center sm:justify-between gap-1 sm:gap-2 pt-5 sm:pt-6 border-t text-caption text-center"
           style={{ borderColor: "var(--color-border)", color: "var(--color-muted-2)" }}
         >
           <span>© {new Date().getFullYear()} {profile.name}</span>

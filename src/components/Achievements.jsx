@@ -12,7 +12,7 @@ export default function Achievements() {
           <Eyebrow>05 — achievements</Eyebrow>
         </Reveal>
         <Reveal direction="up" delay={50} type="spring">
-          <h2 className="font-display font-semibold text-2xl sm:text-3xl md:text-4xl mb-10 sm:mb-14 tracking-tight">
+          <h2 className="text-section-title mb-10 sm:mb-14">
             Highlights &amp; recognition
           </h2>
         </Reveal>
@@ -32,7 +32,7 @@ export default function Achievements() {
                 >
                   <Trophy size={14} className="transition-transform duration-300 group-hover:rotate-12" />
                 </div>
-                <p className="text-xs sm:text-sm leading-relaxed mt-0.5 transition-colors duration-300 group-hover:text-[var(--color-text)]" style={{ color: "var(--color-muted)" }}>
+                <p className="text-small-text mt-0.5 transition-colors duration-300 group-hover:text-[var(--color-text)]" style={{ color: "var(--color-muted)" }}>
                   {achievement}
                 </p>
               </motion.div>

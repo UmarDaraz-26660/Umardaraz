@@ -12,7 +12,7 @@ export default function About() {
           <Eyebrow>01 — about</Eyebrow>
         </Reveal>
         <Reveal direction="up" delay={50} type="spring">
-          <h2 className="font-display font-semibold text-2xl sm:text-3xl md:text-4xl mb-8 tracking-tight">
+          <h2 className="text-section-title mb-8">
             From intern to shipping production code.
           </h2>
         </Reveal>
@@ -21,7 +21,7 @@ export default function About() {
           {/* LEFT: text + stats */}
           <div>
             <Reveal direction="up" delay={100}>
-              <p className="text-base sm:text-lg md:text-xl leading-relaxed mb-8" style={{ color: "var(--color-muted)" }}>
+              <p className="text-body-text mb-8" style={{ color: "var(--color-muted)" }}>
                 {about.summary}
               </p>
             </Reveal>
@@ -34,10 +34,10 @@ export default function About() {
                     className="corner-marks corner-marks-hover p-3 sm:p-4 cursor-default transition-colors hover:bg-[var(--color-surface-hover)]"
                     style={{ backgroundColor: "var(--color-surface)" }}
                   >
-                    <div className="font-display font-semibold text-xl sm:text-2xl" style={{ color: "var(--color-accent)" }}>
+                    <div className="text-hero-subtitle font-bold" style={{ color: "var(--color-accent)" }}>
                       {h.value}
                     </div>
-                    <div className="font-mono text-[10px] sm:text-xs mt-1" style={{ color: "var(--color-muted-2)" }}>
+                    <div className="text-caption mt-1" style={{ color: "var(--color-muted-2)" }}>
                       {h.label}
                     </div>
                   </div>
@@ -54,8 +54,8 @@ export default function About() {
                 >
                   <GraduationCap size={16} className="mt-0.5 shrink-0 animate-pulse" style={{ color: "var(--color-accent)" }} />
                   <div>
-                    <div className="font-semibold text-sm" style={{ color: "var(--color-text)" }}>{edu.degree}</div>
-                    <div className="font-mono text-xs mt-0.5" style={{ color: "var(--color-muted-2)" }}>
+                    <div className="text-small-text font-semibold" style={{ color: "var(--color-text)" }}>{edu.degree}</div>
+                    <div className="text-caption mt-0.5" style={{ color: "var(--color-muted-2)" }}>
                       {edu.school} · {edu.period}
                     </div>
                   </div>

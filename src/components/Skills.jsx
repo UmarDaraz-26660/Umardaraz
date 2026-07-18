@@ -21,12 +21,12 @@ export default function Skills() {
           <Eyebrow>04 — skills</Eyebrow>
         </Reveal>
         <Reveal direction="up" delay={50} type="spring">
-          <h2 className="font-display font-semibold text-2xl sm:text-3xl md:text-4xl mb-4 tracking-tight">
+          <h2 className="text-section-title mb-4">
             Toolbox
           </h2>
         </Reveal>
         <Reveal direction="up" delay={100}>
-          <p className="mb-10 sm:mb-14 max-w-lg text-sm sm:text-base" style={{ color: "var(--color-muted)" }}>
+          <p className="text-body-text max-w-lg mb-10 sm:mb-14" style={{ color: "var(--color-muted)" }}>
             Technologies and tools I use to design, build, and ship production applications.
           </p>
         </Reveal>
@@ -43,7 +43,7 @@ export default function Skills() {
                 >
                   <div className="flex items-center gap-2 mb-3 sm:mb-4">
                     <span className="w-2 h-2 rounded-full shrink-0 pulse-dot" style={{ backgroundColor: colors.text }} />
-                    <h3 className="font-mono text-[10px] sm:text-xs uppercase tracking-wider" style={{ color: colors.text }}>
+                    <h3 className="font-display text-caption uppercase tracking-wider font-semibold" style={{ color: colors.text }}>
                       {group.category}
                     </h3>
                   </div>
@@ -61,7 +61,7 @@ export default function Skills() {
                           damping: 10,
                           delay: i * 0.05 + tagIdx * 0.03,
                         }}
-                        className="skill-tag text-xs sm:text-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-sm border cursor-default"
+                        className="skill-tag text-caption font-semibold px-2 sm:px-3 py-1 sm:py-1.5 rounded-sm border cursor-default"
                         style={{ borderColor: "var(--color-border)", color: "var(--color-text)", backgroundColor: "transparent" }}
                       >
                         {item}
