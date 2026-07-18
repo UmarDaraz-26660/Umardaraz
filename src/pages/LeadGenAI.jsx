@@ -33,7 +33,7 @@ const data = {
     },
     {
       heading: "Challenges",
-      body: "The trickiest part was email validation at scale: distinguishing genuinely deliverable addresses from disposable or malformed ones without slowing down bulk CSV uploads. That meant building an MX-record verification step that could run efficiently across large batches while still giving users fast feedback on each upload.",
+      body: "The main challenge was lead scraping at scale. Raw web scraping quickly ran into anti-bot protections, IP bans, and rate limits when querying company information. To build a robust collection pipeline, I integrated the Google SERP API to reliably extract search engine results, allowing the platform to programmatically gather accurate business listings, websites, and contact endpoints without interruption.",
     },
     {
       heading: "Result",
