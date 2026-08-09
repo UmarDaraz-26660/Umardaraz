@@ -266,6 +266,7 @@ export const education = [
 
 export const achievements = [
   "Passed the National Skill Competency Test conducted by the Higher Education Commission (HEC) of Pakistan.",
+  "Completed the One Million Prompters initiative, gaining practical skills in prompt engineering for AI systems, under the Dubai Centre for Artificial Intelligence and Dubai Future Foundation.",
   "N8N Automation Basics Certificate — Data Crumbs.",
   "Winner of Naat Competition (multiple times) and active participant in university leadership and extracurricular activities.",
 ];
