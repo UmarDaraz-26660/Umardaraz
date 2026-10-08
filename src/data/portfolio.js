@@ -12,6 +12,8 @@ export const profile = {
   resumeFile: "/Umar-Daraz-Resume.pdf",
 };
 
+
+
 export const about = {
   summary:
     "Software Engineering graduate who went from intern to full-time developer at Soriic Pvt Ltd in under a year. I've shipped live production apps — a full SaaS platform, a restaurant POS system, and multiple client websites — handling everything from REST API design to deployment on Vercel, Railway, and cPanel. Lately I've been pairing that with AI and automation tooling (OpenAI API, N8N, chatbots) to ship faster and add more value.",
