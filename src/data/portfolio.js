@@ -6,29 +6,90 @@ export const profile = {
     "I build and ship production web applications — from database schema to deployed URL.",
   email: "umar26660@gmail.com",
   phone: "+92 318 4929544",
-  linkedin: "https://www.linkedin.com/in/umar-daraz-97a343384",
+  linkedin: "https://www.linkedin.com/in/umardaraz",
   github: "https://github.com/UmarDaraz-26660",
   location: "Sargodha, Pakistan",
-  resumeFile: "/Umar-Daraz-Resume.pdf",
+  resumeFile: "/Umar-Daraz-CV.pdf",
 };
-
-
 
 export const about = {
   summary:
-    "Software Engineering graduate who went from intern to full-time developer at Soriic Pvt Ltd in under a year. I've shipped live production apps — a full SaaS platform, a restaurant POS system, and multiple client websites — handling everything from REST API design to deployment on Vercel, Railway, and cPanel. Lately I've been pairing that with AI and automation tooling (OpenAI API, N8N, chatbots) to ship faster and add more value.",
+    "Results-driven Software Engineering graduate with comprehensive expertise in full-stack web development, frontend engineering, backend development, database management, and AI-powered application development. Experienced in designing, developing, deploying, and maintaining scalable web applications through industry employment (Ashtech Digital Solutions, Soriic Pvt Ltd), competitive national programs (ISPR), and real-world production projects. Proficient in React.js, Node.js, Express.js, JavaScript, MySQL, PostgreSQL, RESTful API development, authentication systems, and modern deployment platforms.",
   highlights: [
-    { label: "Live production apps shipped", value: "5" },
-    { label: "Intern → full-time", value: "1 year" },
-    { label: "Tech stack", value: "MERN + SQL" },
+    { label: "Production apps shipped", value: "6+" },
+    { label: "Industry roles & programs", value: "5" },
+    { label: "Core engineering stack", value: "MERN + SQL" },
+    { label: "Full-cycle delivery", value: "End-to-End" },
   ],
 };
 
+export const education = [
+  {
+    degree: "B.S. Software Engineering",
+    school: "Superior University · Sargodha, Pakistan",
+    period: "2022 – 2026",
+    grade: "CGPA: 3.88 / 4.0",
+    details: "Graduated with academic excellence, specialized in full-stack web engineering, system architecture, database design, and software quality assurance.",
+  },
+  {
+    degree: "F.Sc Pre-Engineering",
+    school: "Superior College · Jauharabad, Pakistan",
+    period: "2021 – 2022",
+    grade: "Marks: 1040 / 1100",
+    details: "Pre-Engineering studies with distinction in higher mathematics and physical sciences.",
+  },
+  {
+    degree: "Matriculation (Science)",
+    school: "Govt. High School No. 04 · Jauharabad, Pakistan",
+    period: "2019 – 2020",
+    grade: "Marks: 1022 / 1100",
+    details: "Foundational sciences and computer studies with high academic standing.",
+  },
+];
+
 export const experience = [
   {
-    role: "Full Stack Developer (Employee)",
-    company: "Soriic Pvt Ltd · Remote",
+    role: "Full Stack Web Developer",
+    company: "Ashtech Digital Solutions",
+    location: "On-site",
+    period: "Sep 2026 – Present",
+    isCurrent: true,
+    points: [
+      "Developing and maintaining full-stack web applications for client projects using React.js, Node.js, Express.js, and relational/NoSQL databases.",
+      "Designing and integrating RESTful APIs with responsive React frontends, ensuring secure, scalable, and maintainable code.",
+      "Deploying and maintaining applications in production, debugging issues, and optimizing performance across live projects.",
+    ],
+  },
+  {
+    role: "Admission Office Associate",
+    company: "Superior University · Sargodha, Pakistan",
+    location: "On-site",
+    period: "Sep 2026 – Present",
+    isCurrent: true,
+    points: [
+      "Assisting prospective students with admission inquiries, program guidance, and application procedures.",
+      "Processing and verifying admission applications and supporting documents with accuracy and confidentiality.",
+      "Coordinating with academic departments and the administration to ensure smooth enrollment and record management.",
+    ],
+  },
+  {
+    role: "ISPR Summer Internship Program",
+    company: "Inter-Services Public Relations (ISPR), Pakistan Armed Forces",
+    companyUrl: "https://ispr.gov.pk",
+    location: "Army Cantonment (On-site, Virtual Sessions)",
+    period: "Jul 2026 – Aug 2026",
+    points: [
+      "Selected for ISPR's flagship national youth development program, connecting participants across 21 cities of Pakistan via structured virtual sessions.",
+      "Joined a national cohort of 6,000+ students in interactive sessions with International Relations scholars, the Director General ISPR, and other senior personalities.",
+      "Building professional communication, public engagement, and presentation skills on national affairs and media literacy.",
+      "Gained exposure to large-scale, cross-regional collaboration and structured discourse on current national issues.",
+    ],
+  },
+  {
+    role: "Full Stack Developer Employee",
+    company: "Soriic Pvt Ltd",
     companyUrl: "https://soriic.com",
+    location: "Remote",
     period: "Jan 2026 – May 2026",
     points: [
       "Transitioned from intern to full-time developer based on strong performance during the internship period.",
@@ -40,8 +101,9 @@ export const experience = [
   },
   {
     role: "Full Stack Developer Intern (Design Challenge)",
-    company: "Soriic Pvt Ltd · On-site",
+    company: "Soriic Pvt Ltd",
     companyUrl: "https://soriic.com",
+    location: "On-site",
     period: "Aug 2025 – Dec 2025",
     points: [
       "Designed, developed, and maintained production-ready web applications using the MERN stack.",
@@ -56,8 +118,6 @@ export const experience = [
 export const deployLog = [
   { target: "pizzaghar.pk", host: "cPanel", status: "live" },
   { target: "raizahmedmuhammadtechnicalservicesllc.com", host: "cPanel", status: "live" },
-  // { target: "edenfoodsheadoffice.com", host: "cPanel", status: "live" },
-  // { target: "mapleleaffoodscanada.com", host: "cPanel", status: "live" },
   { target: "umardaraz.vercel.app", host: "vercel", status: "live" },
   { target: "leadgen-ai", host: "Vercel + Railway", status: "live" },
   { target: "PAK DECORES", host: "Vercel", status: "live" },
@@ -77,11 +137,11 @@ export const projects = [
     summary:
       "A full-stack lead generation and email marketing SaaS platform handling end-to-end workflows from lead capture to campaign delivery, with multi-tenant Auth0 authentication and per-user analytics.",
     points: [
+      "Built a full-stack lead generation and email marketing SaaS platform handling end-to-end workflows from lead capture to campaign delivery.",
       "Implemented Auth0-based authentication with user-specific data isolation and role management for secure multi-tenant access.",
       "Developed lead scraping and enrichment modules that collect company details, emails, websites, and contact information at scale.",
       "Engineered bulk/single email validation with MX record verification, disposable-email detection, and CSV upload support.",
       "Created automated email campaign management with SMTP configuration, campaign tracking, and detailed reporting dashboards.",
-      "Designed analytics dashboards providing per-user insights across leads, campaigns, validation runs, and data exports.",
     ],
   },
   {
@@ -89,18 +149,36 @@ export const projects = [
     name: "PizzaGhar POS",
     image: "/images/pizzaghar-pos2.png",
     type: "Restaurant Point of Sale System",
-
     tagline: "A live production POS system managing orders, inventory, and billing.",
     stack: ["React.js", "Node.js", "Express.js", "MySQL"],
     live: "https://pizzaghar.pk",
     hasCaseStudy: true,
-
     summary:
       "A full-stack restaurant POS system managing orders, inventory, and billing for a live production environment, with a responsive UI and real-time order status updates.",
     points: [
+      "Developed a full-stack restaurant POS system managing orders, inventory, and billing for a live production environment.",
       "Built a responsive, mobile-friendly UI using React.js with real-time order status updates.",
       "Designed and optimized a MySQL database schema; exposed RESTful APIs via Node.js and Express.js.",
       "Deployed to production (pizzaghar.pk) with cPanel hosting and managed ongoing maintenance.",
+    ],
+  },
+  {
+    slug: "quran-learn",
+    name: "Quran Learn",
+    image: "/images/QL.png",
+    type: "Role-Based Quran Learning Management System",
+    tagline: "A full-stack LMS with dashboards for admins, teachers, students, and parents.",
+    stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "JWT Authentication"],
+    live: null,
+    github: "https://github.com/UmarDaraz-26660/Quran-Learn-Web-Application",
+    hasCaseStudy: true,
+    summary:
+      "A full-stack Quran Learning Management System with secure role-based access for Admins, Teachers, Students, and Parents, covering attendance, scheduling, results, and fee verification in one platform.",
+    points: [
+      "Developed a full-stack Quran Learning Management System with secure role-based access for Admins, Teachers, Students, and Parents.",
+      "Implemented JWT authentication, bcrypt password encryption, and role-based authorization for secure user management.",
+      "Built dashboards for attendance, scheduling, PTMs, results, fee verification, teacher approvals, and student progress tracking.",
+      "Designed RESTful APIs and an optimized MySQL database, with a responsive React.js and Tailwind CSS interface using reusable components.",
     ],
   },
   {
@@ -109,115 +187,53 @@ export const projects = [
     image: "/images/riazahmad.png",
     type: "Corporate Website",
     tagline: "Professional corporate website for a UAE-based technical services company.",
-    stack: ["React.js", "Tailwind CSS","Node.js"],
+    stack: ["React.js", "Tailwind CSS", "Node.js"],
     live: "https://www.raizahmedmuhammadtechnicalservicesllc.com/",
     hasCaseStudy: false,
     summary:
-      "Designed and developed a modern corporate website for Riaz Ahmed Muhammad Technical Services LLC, showcasing the company's technical expertise, service offerings, and completed projects while strengthening its online presence.",
+      "Designed and developed a modern corporate website for Riaz Ahmad Muhammad Technical Services LLC, showcasing the company's technical expertise, service offerings, and completed projects while strengthening its online presence.",
     points: [
-    "Built a clean and responsive multi-page website highlighting technical services including HVAC, plumbing, electrical, tiling, false ceiling, painting, and maintenance solutions.",
-    "Developed reusable React components with Tailwind CSS to deliver a fast, mobile-friendly, and consistent user experience across all devices.",
-    "Optimized performance and SEO through efficient component architecture, image optimization, lazy loading, and structured content for improved search visibility."
+      "Designed and developed a modern corporate website for Riaz Ahmad Muhammad Technical Services LLC, showcasing the company's technical expertise, service offerings, and completed projects while strengthening its online presence.",
+      "Built a clean and responsive multi-page website highlighting technical services including HVAC, plumbing, electrical, tiling, false ceiling, painting, and maintenance solutions.",
+      "Developed reusable React components with Tailwind CSS to deliver a fast, mobile-friendly, and consistent user experience across all devices.",
+      "Optimized performance and SEO through efficient component architecture, image optimization, lazy loading, and structured content for improved search visibility.",
     ],
   },
-
-  // {
-  //   slug: "maple-leaf-services",
-  //   name: "Maple Leaf Services",
-  //   image: "/images/maple-leaf-services.png",
-  //   type: "Corporate Website",
-  //   tagline: "Structured services site with reusable component architecture.",
-  //   stack: ["React.js"],
-  //   live: "https://mapleleaffoodservices.com",
-  //   hasCaseStudy: false,
-  //   summary:
-  //     "Built a structured corporate website covering services, about, and contact pages for a professional services brand.",
-  //   points: [
-  //     "Ensured fast performance, accessible design, and a clean UI consistent with corporate branding guidelines.",
-  //     "Developed reusable React components to maintain design consistency across all pages.",
-  //   ],
-  // },
-
-
-
   {
-  slug: "quran-learn",
-  name: "Quran Learn",
-  image: "/images/QL.png",
-
-  type: "Role-Based Quran Learning Management System",
-  tagline: "A full-stack LMS with dashboards for admins, teachers, students, and parents.",
-  stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "JWT Authentication"],
-  live: null,
-  github: "https://github.com/UmarDaraz-26660/Quran-Learn-Web-Application",
-  hasCaseStudy: true,
-  summary:
-    "A full-stack Quran Learning Management System with secure role-based access for Admins, Teachers, Students, and Parents, covering attendance, scheduling, results, and fee verification in one platform.",
-  points: [
-    "Developed a full-stack Quran Learning Management System with secure role-based access for Admins, Teachers, Students, and Parents.",
-    "Implemented JWT authentication, bcrypt password encryption, and role-based authorization for secure user management.",
-    "Built dashboards for attendance, scheduling, PTMs, results, fee verification, teacher approvals, and student progress tracking.",
-    "Designed RESTful APIs and an optimized MySQL database, with a responsive React.js and Tailwind CSS interface using reusable components.",
-  ],
-},
-
-
-
-
-
-
-
-
-
+    slug: "pak-decores",
+    name: "Pak Decores",
+    image: "/images/pak-decores.png",
+    type: "Business Website · Luxury Interior & Furniture Manufacturer",
+    tagline: "A brand showcase site for a luxury interior and furniture manufacturer.",
+    stack: ["React.js", "Tailwind CSS"],
+    live: "https://frontend-omega-cyan-93.vercel.app/",
+    hasCaseStudy: false,
+    summary:
+      "Designed and built a business website for a luxury interior and furniture manufacturer, showcasing product lines and brand identity with a clean, premium-feeling interface.",
+    points: [
+      "Designed and built a business website for a luxury interior and furniture manufacturer, showcasing product lines and brand identity with a clean, premium-feeling interface.",
+      "Built a responsive React.js frontend styled with Tailwind CSS for consistent presentation across devices.",
+      "Structured product/brand showcase sections to reflect the manufacturer's luxury positioning.",
+      "Optimized page performance and navigation for a smooth browsing experience.",
+    ],
+  },
   {
-  slug: "pak-decores",
-  name: "Pak Decores",
-  image: "/images/pak-decores.png",
-  type: "Business Website · Luxury Interior & Furniture Manufacturer",
-  tagline: "A brand showcase site for a luxury interior and furniture manufacturer.",
-  stack: ["React.js", "Tailwind CSS"],
-  live: "https://frontend-omega-cyan-93.vercel.app/",
-  hasCaseStudy: false,
-  summary:
-    "Designed and built a business website for a luxury interior and furniture manufacturer, showcasing product lines and brand identity with a clean, premium-feeling interface.",
-  points: [
-    "Built a responsive React.js frontend styled with Tailwind CSS for consistent presentation across devices.",
-    "Structured product/brand showcase sections to reflect the manufacturer's luxury positioning.",
-    "Optimized page performance and navigation for a smooth browsing experience.",
-  ],
-},
-
-
-
-
-
-
-
-
-
-
-
-
- {
-  slug: "personal-portfolio",
-  name: "Personal Developer Portfolio",
-  image: "/images/portfolio.png",
-  type: "Portfolio Website",
-  tagline: "A premium dark-mode developer portfolio built with React and Framer Motion.",
-  stack: ["React.js", "Vite", "Tailwind CSS", "Framer Motion"],
-  live: "https://umardaraz.vercel.app/",
-  hasCaseStudy: false,
-  summary:
-    "Designed and developed a fully responsive personal portfolio SPA showcasing projects, skills, and experience with advanced animations and a developer-themed aesthetic.",
-  points: [
-    "Built a multi-route SPA using React Router v6 with dedicated case study pages for three production projects.",
-    "Engineered advanced UI interactions including a 3D tilt hero with mouse-tracking, laser scanner effect, and scroll-triggered reveal animations using Framer Motion.",
-    "Optimized performance through lazy loading, image optimization, and a scalable CSS variable design system for consistent dark-mode theming.",
-  ],
-},
-
-
-
+    slug: "personal-portfolio",
+    name: "Personal Developer Portfolio",
+    image: "/images/portfolio.png",
+    type: "Personal Portfolio Website · Developer Work",
+    tagline: "A premium dark-mode developer portfolio built with React and Framer Motion.",
+    stack: ["React.js", "Vite", "Tailwind CSS", "Framer Motion"],
+    live: "https://umardaraz.vercel.app/",
+    hasCaseStudy: false,
+    summary:
+      "Designed and developed a fully responsive personal portfolio SPA showcasing projects, skills, and experience with advanced animations and a developer-themed aesthetic.",
+    points: [
+      "Designed and developed a fully responsive personal portfolio SPA to showcase projects, skills, and professional experience with a premium dark-mode UI and developer-themed aesthetic.",
+      "Built a multi-route application using React Router v6 with dedicated case study pages for production projects.",
+      "Engineered advanced UI interactions including a 3D tilt hero with mouse-tracking via Framer Motion, a laser scanner animation, and scroll-triggered reveal effects for a polished user experience.",
+    ],
+  },
 ];
 
 export const skills = [
@@ -242,6 +258,10 @@ export const skills = [
     items: ["Vercel", "Railway", "Netlify", "cPanel", "Shared Hosting"],
   },
   {
+    category: "Tools",
+    items: ["Git", "GitHub", "VS Code", "Postman"],
+  },
+  {
     category: "AI & Automation",
     items: [
       "OpenAI API",
@@ -249,26 +269,36 @@ export const skills = [
       "N8N",
       "AI Chatbot Dev",
       "Lovable (No-Code AI)",
+      "Google Anti-gravity",
       "AI Content & Video Generation",
     ],
-  },
-  {
-    category: "Tools",
-    items: ["Git", "GitHub", "VS Code", "Postman" , "Google Anti-gravity"],
-  },
-];
-
-export const education = [
-  {
-    degree: "B.S. Software Engineering",
-    school: "Superior University · Sargodha, Pakistan",
-    period: "2022 – 2026",
   },
 ];
 
 export const achievements = [
-  "Passed the National Skill Competency Test conducted by the Higher Education Commission (HEC) of Pakistan.",
-  "Completed the One Million Prompters initiative, gaining practical skills in prompt engineering for AI systems, under the Dubai Centre for Artificial Intelligence and Dubai Future Foundation.",
-  "N8N Automation Basics Certificate — Data Crumbs.",
-  "Winner of Naat Competition (multiple times) and active participant in university leadership and extracurricular activities.",
+  {
+    title: "National Skill Competency Test — HEC",
+    description: "Passed the National Skill Competency Test conducted by the Higher Education Commission (HEC) of Pakistan.",
+    badge: "HEC Pakistan",
+  },
+  {
+    title: "ISPR Summer Internship Program Certificate",
+    description: "Successfully completed the flagship national youth development program certificate from Inter-Services Public Relations (ISPR), Pakistan Armed Forces.",
+    badge: "ISPR Armed Forces",
+  },
+  {
+    title: "N8N Automation Basics Certificate",
+    description: "Certified in building autonomous automation workflows and API integrations via Data Crumbs.",
+    badge: "Data Crumbs",
+  },
+  {
+    title: "Naat Competition Winner & University Leadership",
+    description: "Winner of Naat Competition (multiple times) and active participant in university leadership and extracurricular activities.",
+    badge: "University Honors",
+  },
+  {
+    title: "One Million Prompters Initiative",
+    description: "Gained practical skills in prompt engineering for AI systems under the Dubai Centre for Artificial Intelligence and Dubai Future Foundation.",
+    badge: "Dubai Future Foundation",
+  },
 ];

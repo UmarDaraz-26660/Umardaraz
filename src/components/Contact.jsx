@@ -79,14 +79,14 @@ export default function Contact() {
         {/* Contact cards — 1 col on mobile, 2 col on sm+ */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
           {contactLinks.map(({ icon: Icon, label, value, href, description }, i) => (
-            <Reveal key={label} direction="up" delay={180 + i * 60} type="spring">
+            <Reveal key={label} className="h-full" direction="up" delay={180 + i * 60} type="spring">
               <motion.a
                 whileHover={{ y: -4 }}
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
                 href={href}
                 target={href.startsWith("http") ? "_blank" : undefined}
                 rel="noreferrer"
-                className="group flex items-start gap-3 sm:gap-4 p-4 sm:p-5 rounded-sm border transition-all hover:border-[var(--color-accent-dim)] hover:bg-[var(--color-surface-hover)]"
+                className="group flex items-start gap-3 sm:gap-4 p-4 sm:p-5 rounded-sm border transition-all hover:border-[var(--color-accent-dim)] hover:bg-[var(--color-surface-hover)] h-full"
                 style={{ borderColor: "var(--color-border)", backgroundColor: "var(--color-surface)" }}
               >
                 <div

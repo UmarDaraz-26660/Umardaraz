@@ -3,11 +3,11 @@ import CaseStudyLayout from "../components/CaseStudyLayout.jsx";
 const data = {
   name: "LeadGen AI",
   image: "/images/leadgen2.png",
-  type: "Full Stack SaaS Platform · Final Year Design Challenge",
+  type: "Full Stack SaaS Platform · Final Year Project",
   stack: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Auth0", "SMTP"],
   live: null,
   heroTagline:
-    "A multi-tenant SaaS platform that takes a user from raw company data to a delivered, tracked email campaign — built as the primary full-stack contributor on a final year design challenge.",
+    "A multi-tenant SaaS platform that takes a user from raw company data to a delivered, tracked email campaign — built as the primary full-stack contributor for the Final Year Project.",
   sections: [
     {
       heading: "The problem",

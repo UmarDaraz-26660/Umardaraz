@@ -12,11 +12,11 @@ export default function ProjectCard({ project }) {
     <motion.div
       whileHover={{ y: -6 }}
       transition={{ duration: 0.25, ease: "easeOut" }}
-      className="border rounded-sm overflow-hidden flex flex-col project-card-hover group"
+      className="border rounded-sm overflow-hidden flex flex-col project-card-hover group h-full w-full"
       style={{ borderColor: "var(--color-border)", backgroundColor: "var(--color-surface)" }}
     >
       {/* Screenshot */}
-      <div className="aspect-video border-b overflow-hidden relative corner-marks" style={{ borderColor: "var(--color-border)" }}>
+      <div className="aspect-video border-b overflow-hidden relative corner-marks shrink-0" style={{ borderColor: "var(--color-border)" }}>
         {project.image && !imgFailed ? (
           <img
             src={project.image}
@@ -35,7 +35,7 @@ export default function ProjectCard({ project }) {
         )}
       </div>
 
-      <div className="p-4 sm:p-6 flex flex-col flex-1">
+      <div className="p-4 sm:p-6 flex flex-col flex-1 justify-between">
         {/* Header: title + badge */}
         <div className="flex items-start justify-between gap-3 mb-2">
           <h3 className="text-card-title group-hover:text-[var(--color-accent)] transition-colors duration-300">

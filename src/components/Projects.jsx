@@ -23,9 +23,9 @@ export default function Projects() {
         </Reveal>
 
         {/* Single column on mobile, 2-col on md+ */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 items-stretch">
           {projects.map((p, i) => (
-            <Reveal key={p.slug} delay={i * 90}>
+            <Reveal key={p.slug} delay={i * 90} className="h-full flex flex-col">
               <ProjectCard project={p} />
             </Reveal>
           ))}

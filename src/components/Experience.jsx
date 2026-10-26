@@ -17,35 +17,54 @@ export default function Experience() {
           </h2>
         </Reveal>
 
-        <div className="relative pl-5 sm:pl-8">
+        <div className="relative pl-6 sm:pl-8">
           {/* Animated vertical timeline line */}
           <motion.div
             initial={{ scaleY: 0 }}
             whileInView={{ scaleY: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute left-1.5 sm:left-2 top-0 bottom-0 w-px origin-top"
+            className="absolute left-2 sm:left-2.5 top-2 bottom-2 w-px origin-top"
             style={{ backgroundColor: "var(--color-border)" }}
           />
 
           {experience.map((job, i) => (
-            <div key={job.role} className="relative mb-10 sm:mb-14 last:mb-0">
+            <div key={`${job.role}-${job.period}`} className="relative mb-10 sm:mb-14 last:mb-0 pl-4 sm:pl-6">
               {/* Timeline dot */}
               <motion.span
                 initial={{ scale: 0, opacity: 0 }}
                 whileInView={{ scale: 1, opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{ type: "spring", stiffness: 200, damping: 12, delay: i * 0.15 + 0.1 }}
-                className="absolute left-1.5 sm:left-2 top-0.8 w-3 h-3 rounded-full border-2 z-10 -translate-x-1/2"
+                className="absolute left-2 sm:left-2.5 top-1.5 w-3.5 h-3.5 rounded-full border-2 z-10 -translate-x-1/2"
                 style={{ backgroundColor: "var(--color-bg)", borderColor: "var(--color-accent)" }}
               />
 
               <Reveal direction="right" delay={i * 120} type="spring">
-                <div className="font-display text-caption mb-1.5 sm:mb-2 ml-5" style={{ color: "var(--color-accent)" }}>
-                  {job.period}
+                <div className="flex flex-wrap items-center gap-2 mb-2 leading-none">
+                  <span className="font-display text-caption font-semibold" style={{ color: "var(--color-accent)" }}>
+                    {job.period}
+                  </span>
+                  {job.isCurrent && (
+                    <span
+                      className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold"
+                      style={{ backgroundColor: "rgba(74,222,128,0.12)", color: "var(--color-live)" }}
+                    >
+                      <span className="w-1.5 h-1.5 rounded-full pulse-dot" style={{ backgroundColor: "var(--color-live)" }} />
+                      Active Role
+                    </span>
+                  )}
+                  {job.location && (
+                    <span
+                      className="px-2 py-0.5 rounded text-[10px] font-mono border"
+                      style={{ borderColor: "var(--color-border)", color: "var(--color-muted-2)" }}
+                    >
+                      {job.location}
+                    </span>
+                  )}
                 </div>
 
-                <h3 className="text-case-heading mb-1">{job.role}</h3>
+                <h3 className="text-case-heading mb-1.5 font-bold">{job.role}</h3>
 
                 <p className="text-small-text mb-3 sm:mb-4 flex items-center gap-1.5 font-semibold" style={{ color: "var(--color-muted-2)" }}>
                   {job.companyUrl ? (
