@@ -9,7 +9,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/umardaraz",
   github: "https://github.com/UmarDaraz-26660",
   location: "Sargodha, Pakistan",
-  resumeFile: "/Umar-Daraz-CV.pdf",
+  resumeFile: "/Umar-Daraz-resume.pdf",
 };
 
 export const about = {
