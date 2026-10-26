@@ -6,7 +6,7 @@ export const profile = {
     "I build and ship production web applications — from database schema to deployed URL.",
   email: "umar26660@gmail.com",
   phone: "+92 318 4929544",
-  linkedin: "https://www.linkedin.com/in/umardaraz",
+  linkedin: "https://www.linkedin.com/in/umar-daraz-97a343384 ",
   github: "https://github.com/UmarDaraz-26660",
   location: "Sargodha, Pakistan",
   resumeFile: "/Umar-Daraz-resume.pdf",
@@ -16,10 +16,10 @@ export const about = {
   summary:
     "Results-driven Software Engineering graduate with comprehensive expertise in full-stack web development, frontend engineering, backend development, database management, and AI-powered application development. Experienced in designing, developing, deploying, and maintaining scalable web applications through industry employment (Ashtech Digital Solutions, Soriic Pvt Ltd), competitive national programs (ISPR), and real-world production projects. Proficient in React.js, Node.js, Express.js, JavaScript, MySQL, PostgreSQL, RESTful API development, authentication systems, and modern deployment platforms.",
   highlights: [
-    { label: "Production apps shipped", value: "6+" },
-    { label: "Industry roles & programs", value: "5" },
+    { label: "Industry experience", value: "1+ Years" },
+    { label: "Live apps shipped", value: "6+" },
     { label: "Core engineering stack", value: "MERN + SQL" },
-    { label: "Full-cycle delivery", value: "End-to-End" },
+    { label: "Full-stack delivery", value: "End-to-End" },
   ],
 };
 

@@ -2,7 +2,7 @@ import { about } from "../data/portfolio.js";
 import umarImage from "../assets/umar2.png";
 import Eyebrow from "./Eyebrow.jsx";
 import Reveal from "./Reveal.jsx";
-import { Code2, Rocket, Cpu } from "lucide-react";
+import { Code2, Briefcase, Cpu } from "lucide-react";
 
 export default function About() {
   return (
@@ -81,14 +81,14 @@ export default function About() {
                     className="p-2 rounded-sm shrink-0 mt-0.5"
                     style={{ backgroundColor: "rgba(74,222,128,0.1)", color: "var(--color-live)" }}
                   >
-                    <Rocket size={16} />
+                    <Briefcase size={16} />
                   </div>
                   <div>
                     <h3 className="text-small-text font-semibold mb-0.5" style={{ color: "var(--color-text)" }}>
-                      Production-Proven Delivery
+                      Industry Experience &amp; Production Delivery
                     </h3>
                     <p className="text-caption" style={{ color: "var(--color-muted)" }}>
-                      Shipped live SaaS systems, real-time restaurant POS, and high-traffic corporate websites deployed on Vercel, Railway, and cPanel with ongoing reliability.
+                      Currently Full Stack Web Developer at <span style={{ color: "var(--color-text)" }} className="font-semibold">Ashtech Digital Solutions</span>. Previously shipped production code at <span style={{ color: "var(--color-text)" }} className="font-semibold">Soriic Pvt Ltd</span> (intern → employee) and completed the national <span style={{ color: "var(--color-text)" }} className="font-semibold">ISPR</span> program.
                     </p>
                   </div>
                 </div>
