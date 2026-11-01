@@ -127,7 +127,7 @@ export const projects = [
   {
     slug: "citrus-city-residencia",
     name: "Citrus City Residencia",
-    image: "/images/citrus-city.webp",
+    image: "/images/citrus-city.png",
     type: "Enterprise Real Estate ERP & Financial Management System",
     tagline:
       "A full-scale real estate ERP managing plot allotments, installment recovery, accounting, and transfers.",
