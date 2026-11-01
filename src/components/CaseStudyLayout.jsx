@@ -41,14 +41,14 @@ export default function CaseStudyLayout({ data }) {
             <div className="mb-6 sm:mb-10">
               {data.image && !imgFailed ? (
                 <div
-                  className="aspect-video rounded-sm border overflow-hidden relative corner-marks group/case-img cursor-grab"
-                  style={{ borderColor: "var(--color-border)" }}
+                  className="rounded-sm border overflow-hidden relative corner-marks group/case-img p-2 sm:p-4 flex items-center justify-center"
+                  style={{ borderColor: "var(--color-border)", backgroundColor: "var(--color-surface)" }}
                 >
                   <img
                     src={data.image}
                     alt={`Screenshot of ${name}`}
                     loading="lazy"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover/case-img:scale-[1.03]"
+                    className="w-full h-auto max-h-[75vh] object-contain rounded-xs block transition-transform duration-700 group-hover/case-img:scale-[1.01]"
                     onError={() => setImgFailed(true)}
                   />
                 </div>

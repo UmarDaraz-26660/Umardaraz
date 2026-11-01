@@ -116,6 +116,7 @@ export const experience = [
 
 // deploy log — signature element data, drawn from real deployment history
 export const deployLog = [
+  { target: "citrus-finance-portal", host: "Railway", status: "live" },
   { target: "pizzaghar.pk", host: "cPanel", status: "live" },
   { target: "raizahmedmuhammadtechnicalservicesllc.com", host: "cPanel", status: "live" },
   { target: "umardaraz.vercel.app", host: "vercel", status: "live" },
@@ -132,7 +133,7 @@ export const projects = [
     tagline:
       "A full-scale real estate ERP managing plot allotments, installment recovery, accounting, and transfers.",
     stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "Cloudflare R2"],
-    live: null,
+    live: "https://citrus-finance-portal-production-49a4.up.railway.app/login",
     hasCaseStudy: true,
     summary:
       "An enterprise property management ERP built for Citrus City Residencia, featuring spatial plot inventory, dynamic installment schedules, double-entry accounting vouchers, maker-checker ownership transfers, and audit-logged operations.",

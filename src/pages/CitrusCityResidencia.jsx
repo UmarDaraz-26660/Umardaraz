@@ -2,7 +2,7 @@ import CaseStudyLayout from "../components/CaseStudyLayout.jsx";
 
 const data = {
   name: "Citrus City Residencia",
-  image: "/images/citrus-city.webp",
+  image: "/images/citrus-city.png",
   type: "Enterprise Real Estate ERP & Financial Management System",
   stack: [
     "React.js",
@@ -14,7 +14,7 @@ const data = {
     "JWT Authentication",
     "jsPDF",
   ],
-  live: null,
+  live: "https://citrus-finance-portal-production-49a4.up.railway.app/login",
   heroTagline:
     "A full-scale property management ERP and double-entry financial accounting platform engineered for a premier real estate housing society — handling plot allotments, multi-year installment recovery, maker-checker transfers, and audit-governed accounting.",
   sections: [
