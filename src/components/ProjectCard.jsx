@@ -16,13 +16,16 @@ export default function ProjectCard({ project }) {
       style={{ borderColor: "var(--color-border)", backgroundColor: "var(--color-surface)" }}
     >
       {/* Screenshot */}
-      <div className="aspect-video border-b overflow-hidden relative corner-marks shrink-0" style={{ borderColor: "var(--color-border)" }}>
+      <div
+        className="aspect-video border-b overflow-hidden relative corner-marks shrink-0 p-2 sm:p-3 flex items-center justify-center"
+        style={{ borderColor: "var(--color-border)", backgroundColor: "var(--color-surface)" }}
+      >
         {project.image && !imgFailed ? (
           <img
             src={project.image}
             alt={`Screenshot of ${project.name} — ${project.type}`}
             loading="lazy"
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-contain rounded-xs transition-transform duration-500 group-hover:scale-[1.02]"
             onError={() => setImgFailed(true)}
           />
         ) : (
