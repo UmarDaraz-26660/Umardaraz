@@ -10,6 +10,7 @@ export const profile = {
   github: "https://github.com/UmarDaraz-26660",
   location: "Sargodha, Pakistan",
   resumeFile: "/Umar-Daraz-Resume.pdf",
+  
 };
 
 export const about = {
