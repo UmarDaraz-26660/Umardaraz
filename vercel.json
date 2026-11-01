@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    {
+      "source": "/Umar-Daraz-Resume.pdf",
+      "destination": "/Umar-Daraz-resume.pdf"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
+
