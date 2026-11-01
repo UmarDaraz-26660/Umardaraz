@@ -125,6 +125,27 @@ export const deployLog = [
 
 export const projects = [
   {
+    slug: "citrus-city-residencia",
+    name: "Citrus City Residencia",
+    image: "/images/citrus-city.webp",
+    type: "Enterprise Real Estate ERP & Financial Management System",
+    tagline:
+      "A full-scale real estate ERP managing plot allotments, installment recovery, accounting, and transfers.",
+    stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "Cloudflare R2"],
+    live: null,
+    hasCaseStudy: true,
+    summary:
+      "An enterprise property management ERP built for Citrus City Residencia, featuring spatial plot inventory, dynamic installment schedules, double-entry accounting vouchers, maker-checker ownership transfers, and audit-logged operations.",
+    points: [
+      "Architected and developed an enterprise Property Management ERP for Citrus City Residencia, centralizing spatial plot inventories, customer KYC, and multi-block records.",
+      "Engineered customer registration with automated unique registration numbering, dynamic installment payment plan generation (monthly/quarterly/half-yearly), and document uploads.",
+      "Implemented dual-step maker-checker workflows for plot ownership transfers, cancellations, and refund settlements with comprehensive audit trails.",
+      "Built double-entry financial accounting modules including voucher creation, installment matching, bank deposit slips, balance sheets, and trial balances.",
+      "Integrated interactive spatial plot status registry (Available, Booked, Reserved, Token) with batch Excel synchronization.",
+      "Generated professional client-side PDF documents and executive reporting suites using jsPDF for payment plans, receipts, and financial statements.",
+    ],
+  },
+  {
     slug: "leadgen-ai",
     name: "LeadGen AI",
     image: "/images/leadgen.png",

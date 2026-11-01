@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage.jsx";
+import CitrusCityResidencia from "./pages/CitrusCityResidencia.jsx";
 import LeadGenAI from "./pages/LeadGenAI.jsx";
 import PizzaGharPOS from "./pages/PizzaGharPOS.jsx";
 import QuranLearn from "./pages/QuranLearn.jsx";
@@ -14,6 +15,7 @@ export default function App() {
       <WhatsAppButton />
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/projects/citrus-city-residencia" element={<CitrusCityResidencia />} />
         <Route path="/projects/leadgen-ai" element={<LeadGenAI />} />
         <Route path="/projects/pizzaghar-pos" element={<PizzaGharPOS />} />
         <Route path="/projects/quran-learn" element={<QuranLearn />} />
