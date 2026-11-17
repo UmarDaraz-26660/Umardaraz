@@ -64,7 +64,7 @@ export const experience = [
     role: "Admission Office Associate",
     company: "Superior University · Sargodha, Pakistan",
     location: "On-site",
-    period: "Sep 2026 – Present",
+    period: "Aug 2026 – Nov 2026",
     isCurrent: true,
     points: [
       "Assisting prospective students with admission inquiries, program guidance, and application procedures.",
