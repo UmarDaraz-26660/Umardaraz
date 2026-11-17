@@ -66,9 +66,9 @@ export const experience = [
     location: "On-site",
     period: "Aug 2026 – Nov 2026",
     points: [
-      "Assisting prospective students with admission inquiries, program guidance, and application procedures.",
-      "Processing and verifying admission applications and supporting documents with accuracy and confidentiality.",
-      "Coordinating with academic departments and the administration to ensure smooth enrollment and record management.",
+      "Assisted prospective students with admission inquiries, program guidance, and application procedures.",
+      "Processed and verified admission applications and supporting documents with accuracy and confidentiality.",
+      "Coordinated with academic departments and the administration to ensure smooth enrollment and record management.",
     ],
   },
   {
