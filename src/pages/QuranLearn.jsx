@@ -6,7 +6,7 @@ const data = {
   stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "JWT Authentication"],
   live: null,
   github: "https://github.com/UmarDaraz-26660/Quran-Learn-Web-Application",
-  image: "/images/QLD.jpeg",
+  image: "/images/QLD.webp",
   heroTagline:
     "A full-stack learning management system for online Quran education, with dedicated dashboards for Admins, Teachers, Students, and Parents.",
   sections: [

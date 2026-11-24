@@ -3,7 +3,7 @@ import { motion, useMotionValue, useTransform, useSpring } from "framer-motion";
 import { ArrowDown, Download, Mail, MapPin } from "lucide-react";
 import { profile } from "../data/portfolio.js";
 import DeployLog from "./DeployLog.jsx";
-import heroImage from "../assets/umar.png";
+import heroImage from "../assets/umar.webp";
 
 const container = {
   hidden: {},
@@ -191,6 +191,7 @@ export default function Hero() {
                 src={heroImage}
                 alt="Umar Daraz — Full Stack Web Developer"
                 fetchPriority="high"
+                decoding="async"
                 width={384}
                 height={384}
                 className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"

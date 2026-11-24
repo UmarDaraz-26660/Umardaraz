@@ -127,7 +127,7 @@ export const projects = [
   {
     slug: "citrus-city-residencia",
     name: "Citrus City Residencia",
-    image: "/images/citrus-city.png",
+    image: "/images/citrus-city.webp",
     type: "Enterprise Real Estate ERP & Financial Management System",
     tagline:
       "A full-scale real estate ERP managing plot allotments, installment recovery, accounting, and transfers.",
@@ -148,7 +148,7 @@ export const projects = [
   {
     slug: "leadgen-ai",
     name: "LeadGen AI",
-    image: "/images/leadgen.png",
+    image: "/images/leadgen.webp",
     type: "Full Stack SaaS Platform · Final Year Project",
     tagline:
       "End-to-end lead generation and email marketing SaaS — from scraping to campaign analytics.",
@@ -168,7 +168,7 @@ export const projects = [
   {
     slug: "pizzaghar-pos",
     name: "PizzaGhar POS",
-    image: "/images/pizzaghar-pos2.png",
+    image: "/images/pizzaghar-pos2.webp",
     type: "Restaurant Point of Sale System",
     tagline: "A live production POS system managing orders, inventory, and billing.",
     stack: ["React.js", "Node.js", "Express.js", "MySQL"],
@@ -186,7 +186,7 @@ export const projects = [
   {
     slug: "quran-learn",
     name: "Quran Learn",
-    image: "/images/QL.png",
+    image: "/images/QL.webp",
     type: "Role-Based Quran Learning Management System",
     tagline: "A full-stack LMS with dashboards for admins, teachers, students, and parents.",
     stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "JWT Authentication"],
@@ -205,7 +205,7 @@ export const projects = [
   {
     slug: "raiz-ahmed-technical-services",
     name: "Riaz Ahmad Muhammad Technical Services LLC",
-    image: "/images/riazahmad.png",
+    image: "/images/riazahmad.webp",
     type: "Corporate Website",
     tagline: "Professional corporate website for a UAE-based technical services company.",
     stack: ["React.js", "Tailwind CSS", "Node.js"],
@@ -223,7 +223,7 @@ export const projects = [
   {
     slug: "pak-decores",
     name: "Pak Decores",
-    image: "/images/pak-decores.png",
+    image: "/images/pak-decores.webp",
     type: "Business Website · Luxury Interior & Furniture Manufacturer",
     tagline: "A brand showcase site for a luxury interior and furniture manufacturer.",
     stack: ["React.js", "Tailwind CSS"],
@@ -241,7 +241,7 @@ export const projects = [
   {
     slug: "personal-portfolio",
     name: "Personal Developer Portfolio",
-    image: "/images/portfolio.png",
+    image: "/images/portfolio.webp",
     type: "Personal Portfolio Website · Developer Work",
     tagline: "A premium dark-mode developer portfolio built with React and Framer Motion.",
     stack: ["React.js", "Vite", "Tailwind CSS", "Framer Motion"],

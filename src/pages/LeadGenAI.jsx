@@ -2,7 +2,7 @@ import CaseStudyLayout from "../components/CaseStudyLayout.jsx";
 
 const data = {
   name: "LeadGen AI",
-  image: "/images/leadgen2.png",
+  image: "/images/leadgen2.webp",
   type: "Full Stack SaaS Platform · Final Year Project",
   stack: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Auth0", "SMTP"],
   live: null,

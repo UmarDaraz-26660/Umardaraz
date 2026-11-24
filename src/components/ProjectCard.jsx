@@ -25,6 +25,7 @@ export default function ProjectCard({ project }) {
             src={project.image}
             alt={`Screenshot of ${project.name} — ${project.type}`}
             loading="lazy"
+            decoding="async"
             className="w-full h-full object-contain rounded-xs transition-transform duration-500 group-hover:scale-[1.02]"
             onError={() => setImgFailed(true)}
           />

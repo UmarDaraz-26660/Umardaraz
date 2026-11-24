@@ -2,7 +2,7 @@ import CaseStudyLayout from "../components/CaseStudyLayout.jsx";
 
 const data = {
   name: "PizzaGhar POS",
-  image: "/images/pizzaghar-pos.png",
+  image: "/images/pizzaghar-pos.webp",
   type: "Restaurant Point of Sale System",
   stack: ["React.js", "Node.js", "Express.js", "MySQL"],
   live: "https://pizzaghar.pk",

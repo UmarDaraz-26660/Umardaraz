@@ -1,5 +1,5 @@
 import { about } from "../data/portfolio.js";
-import umarImage from "../assets/umar2.png";
+import umarImage from "../assets/umar2.webp";
 import Eyebrow from "./Eyebrow.jsx";
 import Reveal from "./Reveal.jsx";
 import { Code2, Briefcase, Cpu } from "lucide-react";
@@ -130,6 +130,7 @@ export default function About() {
                     src={umarImage}
                     alt="Umar Daraz — Full Stack Web Developer"
                     loading="lazy"
+                    decoding="async"
                     width={320}
                     height={320}
                     className="w-full h-full object-cover object-[center_25%] transition-transform duration-500 group-hover:scale-105"

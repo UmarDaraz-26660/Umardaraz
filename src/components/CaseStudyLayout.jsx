@@ -48,6 +48,7 @@ export default function CaseStudyLayout({ data }) {
                     src={data.image}
                     alt={`Screenshot of ${name}`}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-auto max-h-[75vh] object-contain rounded-xs block transition-transform duration-700 group-hover/case-img:scale-[1.01]"
                     onError={() => setImgFailed(true)}
                   />
