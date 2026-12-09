@@ -2,7 +2,7 @@ import CaseStudyLayout from "../components/CaseStudyLayout.jsx";
 
 const data = {
   name: "Citrus City Residencia",
-  image: "/images/citrus-city.webp",
+  image: "/images/CitrusDashboard.webp",
   type: "Enterprise Real Estate ERP & Financial Management System",
   stack: [
     "React.js",

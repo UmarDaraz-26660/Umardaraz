@@ -1,9 +1,13 @@
+import { useState } from "react";
 import { projects } from "../data/portfolio.js";
 import Eyebrow from "./Eyebrow.jsx";
 import Reveal from "./Reveal.jsx";
 import ProjectCard from "./ProjectCard.jsx";
+import ProjectPreviewModal from "./ProjectPreviewModal.jsx";
 
 export default function Projects() {
+  const [selectedProject, setSelectedProject] = useState(null);
+
   return (
     <section id="projects" className="px-4 sm:px-6 py-20 sm:py-28 border-t" style={{ borderColor: "var(--color-border)" }}>
       <div className="max-w-6xl mx-auto">
@@ -26,11 +30,16 @@ export default function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 items-stretch">
           {projects.map((p, i) => (
             <Reveal key={p.slug} delay={i * 90} className="h-full flex flex-col">
-              <ProjectCard project={p} />
+              <ProjectCard project={p} onPreview={() => setSelectedProject(p)} />
             </Reveal>
           ))}
         </div>
       </div>
+
+      <ProjectPreviewModal
+        project={selectedProject}
+        onClose={() => setSelectedProject(null)}
+      />
     </section>
   );
 }

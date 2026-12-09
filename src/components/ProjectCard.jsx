@@ -1,11 +1,10 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ChevronDown, ExternalLink, FileText, ImageIcon } from "lucide-react";
+import { ExternalLink, Eye, FileText, ImageIcon } from "lucide-react";
 import { GithubIcon } from "./BrandIcons.jsx";
 
-export default function ProjectCard({ project }) {
-  const [open, setOpen] = useState(false);
+export default function ProjectCard({ project, onPreview }) {
   const [imgFailed, setImgFailed] = useState(false);
 
   return (
@@ -17,7 +16,17 @@ export default function ProjectCard({ project }) {
     >
       {/* Screenshot */}
       <div
-        className="aspect-video border-b overflow-hidden relative corner-marks shrink-0 p-2 sm:p-3 flex items-center justify-center"
+        onClick={onPreview}
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            onPreview?.();
+          }
+        }}
+        aria-label={`Quick preview ${project.name}`}
+        className="aspect-video border-b overflow-hidden relative corner-marks shrink-0 p-2 sm:p-3 flex items-center justify-center cursor-pointer"
         style={{ borderColor: "var(--color-border)", backgroundColor: "var(--color-surface)" }}
       >
         {project.image && !imgFailed ? (
@@ -40,72 +49,54 @@ export default function ProjectCard({ project }) {
       </div>
 
       <div className="p-4 sm:p-6 flex flex-col flex-1 justify-between">
-        {/* Header: title + badge */}
-        <div className="flex items-start justify-between gap-3 mb-2">
-          <h3 className="text-card-title group-hover:text-[var(--color-accent)] transition-colors duration-300">
-            {project.name}
-          </h3>
-          <div className="flex items-center gap-2 shrink-0">
-            {project.live && (
-              <span
-                className="flex items-center gap-1 px-2 py-0.5 rounded-sm text-caption font-semibold"
-                style={{ backgroundColor: "rgba(74,222,128,0.12)", color: "var(--color-live)" }}
-              >
-                <span className="w-1.5 h-1.5 rounded-full pulse-dot" style={{ backgroundColor: "var(--color-live)" }} />
-                live
-              </span>
-            )}
-            {!project.live && project.github && (
-              <span
-                className="flex items-center gap-1 px-2 py-0.5 rounded-sm text-caption font-semibold"
-                style={{ backgroundColor: "rgba(34,211,238,0.10)", color: "var(--color-accent)" }}
-              >
-                open source
-              </span>
-            )}
+        <div>
+          {/* Header: title + badge */}
+          <div className="flex items-start justify-between gap-3 mb-2">
+            <h3 className="text-card-title group-hover:text-[var(--color-accent)] transition-colors duration-300">
+              {project.name}
+            </h3>
+            <div className="flex items-center gap-2 shrink-0">
+              {project.live && (
+                <span
+                  className="flex items-center gap-1 px-2 py-0.5 rounded-sm text-caption font-semibold"
+                  style={{ backgroundColor: "rgba(74,222,128,0.12)", color: "var(--color-live)" }}
+                >
+                  <span className="w-1.5 h-1.5 rounded-full pulse-dot" style={{ backgroundColor: "var(--color-live)" }} />
+                  live
+                </span>
+              )}
+              {!project.live && project.github && (
+                <span
+                  className="flex items-center gap-1 px-2 py-0.5 rounded-sm text-caption font-semibold"
+                  style={{ backgroundColor: "rgba(34,211,238,0.10)", color: "var(--color-accent)" }}
+                >
+                  open source
+                </span>
+              )}
+            </div>
           </div>
-        </div>
 
-        {/* Type */}
-        <p className="text-caption mb-2 sm:mb-3 font-semibold" style={{ color: "var(--color-accent)" }}>
-          {project.type}
-        </p>
+          {/* Type */}
+          <p className="text-caption mb-2 sm:mb-3 font-semibold" style={{ color: "var(--color-accent)" }}>
+            {project.type}
+          </p>
 
-        {/* Tagline */}
-        <p className="text-small-text mb-3 sm:mb-4" style={{ color: "var(--color-muted)" }}>
-          {project.tagline}
-        </p>
+          {/* Tagline */}
+          <p className="text-small-text mb-3 sm:mb-4" style={{ color: "var(--color-muted)" }}>
+            {project.tagline}
+          </p>
 
-        {/* Stack tags */}
-        <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-4 sm:mb-5">
-          {project.stack.map((s) => (
-            <span
-              key={s}
-              className="text-caption px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-sm border transition-colors duration-300 group-hover:border-[var(--color-accent-dim)] group-hover:text-[var(--color-text)] font-semibold"
-              style={{ borderColor: "var(--color-border)", color: "var(--color-muted)" }}
-            >
-              {s}
-            </span>
-          ))}
-        </div>
-
-        {/* Expandable detail */}
-        <div
-          className="grid transition-all duration-300 ease-out"
-          style={{ gridTemplateRows: open ? "1fr" : "0fr" }}
-        >
-          <div className="overflow-hidden">
-            <p className="text-small-text mb-3 sm:mb-4" style={{ color: "var(--color-muted)" }}>
-              {project.summary}
-            </p>
-            <ul className="space-y-1.5 sm:space-y-2 mb-4 sm:mb-5">
-              {project.points.map((p) => (
-                <li key={p} className="flex gap-2 sm:gap-3 text-small-text" style={{ color: "var(--color-muted)" }}>
-                  <span className="shrink-0 mt-0.5" style={{ color: "var(--color-accent)" }}>▸</span>
-                  <span>{p}</span>
-                </li>
-              ))}
-            </ul>
+          {/* Stack tags */}
+          <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-4 sm:mb-5">
+            {project.stack.map((s) => (
+              <span
+                key={s}
+                className="text-caption px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-sm border transition-colors duration-300 group-hover:border-[var(--color-accent-dim)] group-hover:text-[var(--color-text)] font-semibold"
+                style={{ borderColor: "var(--color-border)", color: "var(--color-muted)" }}
+              >
+                {s}
+              </span>
+            ))}
           </div>
         </div>
 
@@ -113,16 +104,13 @@ export default function ProjectCard({ project }) {
         <div className="mt-auto pt-1">
           <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-2">
             <button
-              onClick={() => setOpen((o) => !o)}
+              type="button"
+              onClick={onPreview}
               className="inline-flex items-center gap-1.5 text-button transition-colors hover:text-[var(--color-accent)] cursor-pointer"
               style={{ color: "var(--color-muted)" }}
             >
-              {open ? "Show less" : "Quick preview"}
-              <ChevronDown
-                size={14}
-                className="transition-transform duration-300"
-                style={{ transform: open ? "rotate(180deg)" : "rotate(0deg)" }}
-              />
+              <Eye size={14} />
+              Quick preview
             </button>
 
             {project.hasCaseStudy && (
