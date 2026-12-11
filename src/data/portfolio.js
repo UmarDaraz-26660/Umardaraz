@@ -52,12 +52,12 @@ export const experience = [
     role: "Full Stack Web Developer",
     company: "Ashtech Digital Solutions",
     location: "On-site",
-    period: "Sep 2026 – Present",
-    isCurrent: true,
+    period: "Sep 2026 – Dec 2026",
+    isCurrent: false,
     points: [
-      "Developing and maintaining full-stack web applications for client projects using React.js, Node.js, Express.js, and relational/NoSQL databases.",
-      "Designing and integrating RESTful APIs with responsive React frontends, ensuring secure, scalable, and maintainable code.",
-      "Deploying and maintaining applications in production, debugging issues, and optimizing performance across live projects.",
+      "Developed and maintained full-stack web applications for client projects using React.js, Node.js, Express.js, and relational databases.",
+      "Designed and integrated RESTful APIs with responsive React frontends, ensuring secure, scalable, and maintainable code.",
+      "Deployed and maintained applications in production, debugging issues, and optimizing performance across live projects.",
     ],
   },
   {
@@ -124,6 +124,7 @@ export const deployLog = [
 ];
 
 export const projects = [
+
   {
     slug: "dar-e-arqam-portal",
     name: "Dar-e-Arqam School Portal",
@@ -165,6 +166,30 @@ export const projects = [
       "Generated professional client-side PDF documents and executive reporting suites using jsPDF for payment plans, receipts, and financial statements.",
     ],
   },
+
+
+
+  {
+    slug: "citrus-pave",
+    name: "CitrusPave Management System",
+    image: "/images/pavlogin.webp",
+    type: "Paver Plant Manufacturing, Inventory & Accounting ERP · Ashtech Digital Solutions",
+    tagline:
+      "Offline-ready manufacturing, BOM batch production, inventory, and double-entry accounting ERP for a paver plant.",
+    stack: ["React 18", "TypeScript", "Node.js", "Express.js", "Prisma", "SQLite", "Tailwind CSS"],
+    live: null,
+    hasCaseStudy: true,
+    summary:
+      "A portable, zero-install enterprise ERP developed at Ashtech Digital Solutions for Citrus Paver Plant — tracking raw material silos, BOM batch manufacturing, curing yard maturity, sales dispatches, payroll, and an immutable double-entry general ledger.",
+    points: [
+      "Engineered a TypeScript monorepo ERP combining React 18, TanStack Query, Express.js, Prisma ORM, and embedded SQLite for zero-maintenance offline single-PC plant operation.",
+      "Built the 4-stage plant production workflow covering Raw Materials Inward, BOM Press Production batches, Curing Yard tracking, and Site Dispatches with gate passes.",
+      "Implemented double-entry accounting modules including Chart of Accounts, Vouchers, General Ledger, Customer & Supplier Aging, Financial Statements, Trial Balance, Period Close, and Payroll.",
+      "Created an executive dashboard with real-time funds breakdown, stock valuation, monthly profit/margin KPIs, daily production vs. dispatch charts (Recharts), and raw material silo restock alerts.",
+      "Added Decimal.js precision arithmetic, SQLite accounting triggers, single-PC lock-file protection, and verified automated database backup/restore with rollback safeguards.",
+    ],
+  },
+
   {
     slug: "leadgen-ai",
     name: "LeadGen AI",
