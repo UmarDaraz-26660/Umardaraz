@@ -125,6 +125,26 @@ export const deployLog = [
 
 export const projects = [
   {
+    slug: "dar-e-arqam-portal",
+    name: "Dar-e-Arqam School Portal",
+    image: "/images/darearqamlogin.webp",
+    type: "Multi-Branch School LMS & Academic ERP · Team Project (Ashtech Digital Solutions)",
+    tagline:
+      "Enterprise multi-branch school LMS, Academic ERP, HR/Payroll, and double-entry accounting across 4 role-based portals.",
+    stack: ["React 18", "TypeScript", "Node.js", "Express.js", "MySQL 8.0", "Tailwind CSS", "Docker"],
+    live: null,
+    hasCaseStudy: true,
+    summary:
+      "Developed collaboratively as part of the Ashtech Digital Solutions engineering team for Dar-e-Arqam Schools — unifying Head Office Secretariat governance, campus-isolated Branch Admin ERP, Teacher classroom tools, and a Parent/Student portal with multi-child switching.",
+    points: [
+      "Collaborated on a 4-portal multi-tenant architecture (Head Office Secretariat, Branch Admin, Teacher, and Parent/Student) engineered for nationwide campus scale.",
+      "Built full-stack features across React 18 + TypeScript and modular Node.js/Express REST APIs backed by MySQL 8.0 with idempotent startup auto-migrations.",
+      "Implemented campus-isolated admissions (inquiry, merit lists, kinship sibling enrollment, bulk Excel import, inter-branch migration, and session rollover) and HR/payroll with itemized allowances.",
+      "Contributed to double-entry accounting vouchers (CRV/CPV/BRV/BPV/JV), fee challans with configurable late-fine policies, Trial Balance & P&L, daily cash closing, and Head Office royalty settlement.",
+      "Engineered official printable PDF and Excel reporting suites (including the Dar-e-Arqam School Evaluation Report and term report cards) using jsPDF and ExcelJS.",
+    ],
+  },
+  {
     slug: "citrus-city-residencia",
     name: "Citrus City Residencia",
     image: "/images/citrus-city.webp",
