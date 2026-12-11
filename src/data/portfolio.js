@@ -132,7 +132,7 @@ export const projects = [
     type: "Multi-Branch School LMS & Academic ERP · Team Project (Ashtech Digital Solutions)",
     tagline:
       "Enterprise multi-branch school LMS, Academic ERP, HR/Payroll, and double-entry accounting across 4 role-based portals.",
-    stack: ["React 18", "TypeScript", "Node.js", "Express.js", "MySQL 8.0", "Tailwind CSS", "Docker"],
+    stack: ["React 18", "TypeScript", "Node.js", "Express.js", "MySQL 8.0", "Tailwind CSS", "JsPDF"],
     live: null,
     hasCaseStudy: true,
     summary:
