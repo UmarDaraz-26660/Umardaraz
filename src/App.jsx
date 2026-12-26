@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage.jsx";
+import SBSPOS from "./pages/SBSPOS.jsx";
 import CitrusPave from "./pages/CitrusPave.jsx";
 import DarEArqamPortal from "./pages/DarEArqamPortal.jsx";
 import CitrusCityResidencia from "./pages/CitrusCityResidencia.jsx";
@@ -17,6 +18,7 @@ export default function App() {
       <WhatsAppButton />
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/projects/sbs-pos" element={<SBSPOS />} />
         <Route path="/projects/citrus-pave" element={<CitrusPave />} />
         <Route path="/projects/dar-e-arqam-portal" element={<DarEArqamPortal />} />
         <Route path="/projects/citrus-city-residencia" element={<CitrusCityResidencia />} />

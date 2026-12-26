@@ -14,10 +14,10 @@ export const profile = {
 
 export const about = {
   summary:
-    "Results-driven Software Engineering graduate with comprehensive expertise in full-stack web development, frontend engineering, backend development, database management, and AI-powered application development. Experienced in designing, developing, deploying, and maintaining scalable web applications through industry employment (Ashtech Digital Solutions, Soriic Pvt Ltd), competitive national programs (ISPR), and real-world production projects. Proficient in React.js, Node.js, Express.js, JavaScript, MySQL, PostgreSQL, RESTful API development, authentication systems, and modern deployment platforms.",
+    "Results-driven Software Engineering graduate with comprehensive expertise in full-stack web development, frontend engineering, backend development, database management, and AI-powered application development. Experienced in designing, developing, deploying, and maintaining scalable web applications through industry employment (Ashtech Digital Solutions, Soriic Pvt Ltd), competitive national programs (ISPR), and real-world production projects. Proficient in React.js, TypeScript, Node.js, Express.js, Prisma, MySQL, PostgreSQL, Redis, RESTful API development, authentication systems, and modern deployment platforms.",
   highlights: [
     { label: "Industry experience", value: "1+ Years" },
-    { label: "Live apps shipped", value: "6+" },
+    { label: "Production apps", value: "10+" },
     { label: "Core engineering stack", value: "MERN + SQL" },
     { label: "Full-stack delivery", value: "End-to-End" },
   ],
@@ -115,6 +115,7 @@ export const experience = [
 
 // deploy log — signature element data, drawn from real deployment history
 export const deployLog = [
+  { target: "sbs-pos.vercel.app", host: "Vercel + Render", status: "live" },
   { target: "citrus-finance-portal", host: "Railway", status: "live" },
   { target: "pizzaghar.pk", host: "cPanel", status: "live" },
   { target: "raizahmedmuhammadtechnicalservicesllc.com", host: "cPanel", status: "live" },
@@ -124,7 +125,26 @@ export const deployLog = [
 ];
 
 export const projects = [
-
+  {
+    slug: "sbs-pos",
+    name: "SBS POS — Saeed Battery Service",
+    image: "/images/sbslogin.webp",
+    type: "Full-Stack Battery Shop POS, Inventory & Accounting System",
+    tagline:
+      "Live production POS managing battery sales, acid & scrap stock, workshop charging slips, ledgers, and WhatsApp PDF invoicing.",
+    stack: ["React 19", "TypeScript", "Node.js", "Express.js", "Prisma", "MySQL", "Redis"],
+    live: "https://sbs-pos.vercel.app/#/dashboard",
+    hasCaseStudy: true,
+    summary:
+      "A cloud-hosted production POS and accounting platform built for Saeed Battery Service & Power Solution, featuring real-time inventory, acid & scrap tracking, charging slips, credit party ledgers, multi-wallet balances, counter privacy mode, and WhatsApp PDF sharing.",
+    points: [
+      "Engineered a full-stack React 19 + TypeScript and Node.js + Express + Prisma POS backed by TiDB Cloud MySQL and Upstash Redis sessions.",
+      "Built specialized modules for Sales, Purchases, Inventory, Acid stock (with per-litre cost tracking), Scrap battery buybacks, Workshop Charging slips, Expenses, and Labour wages.",
+      "Implemented Party credit ledgers, multi-wallet cash/bank tracking with negative-balance protection, PKT timezone handling, and a Dashboard Hide/Show privacy toggle for counter use.",
+      "Added client-side PDF generation (jsPDF + html2canvas) to share Sale Invoices, Charging Slips, and Party Statements directly to WhatsApp.",
+      "Deployed on Vercel + Render with a same-origin API proxy for seamless cross-browser session cookies and full JSON database backup/restore support.",
+    ],
+  },
   {
     slug: "dar-e-arqam-portal",
     name: "Dar-e-Arqam School Portal",
@@ -305,23 +325,23 @@ export const projects = [
 export const skills = [
   {
     category: "Languages",
-    items: ["JavaScript (ES6+)", "C++", "Python"],
+    items: ["JavaScript (ES6+)", "TypeScript", "C++", "Python"],
   },
   {
     category: "Frontend",
-    items: ["React.js", "HTML5", "CSS3", "Tailwind CSS", "Vite"],
+    items: ["React.js", "HTML5", "CSS3", "Tailwind CSS", "Vite", "TanStack Query"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Express.js", "REST APIs", "JWT Authentication"],
+    items: ["Node.js", "Express.js", "Prisma ORM", "REST APIs", "JWT Authentication"],
   },
   {
     category: "Databases",
-    items: ["PostgreSQL", "MySQL", "MongoDB"],
+    items: ["MySQL", "PostgreSQL", "SQLite", "MongoDB", "Redis"],
   },
   {
     category: "Deployment",
-    items: ["Vercel", "Railway", "Netlify", "cPanel", "Shared Hosting"],
+    items: ["Vercel", "Render", "Railway", "Docker", "Netlify", "cPanel"],
   },
   {
     category: "Tools",

@@ -88,7 +88,7 @@ export default function About() {
                       Industry Experience &amp; Production Delivery
                     </h3>
                     <p className="text-caption" style={{ color: "var(--color-muted)" }}>
-                      Currently Full Stack Web Developer at <span style={{ color: "var(--color-text)" }} className="font-semibold">Ashtech Digital Solutions</span>. Previously shipped production code at <span style={{ color: "var(--color-text)" }} className="font-semibold">Soriic Pvt Ltd</span> (intern → employee) and completed the national <span style={{ color: "var(--color-text)" }} className="font-semibold">ISPR</span> program.
+                      Shipped production systems as a Full Stack Web Developer at <span style={{ color: "var(--color-text)" }} className="font-semibold">Ashtech Digital Solutions</span> and <span style={{ color: "var(--color-text)" }} className="font-semibold">Soriic Pvt Ltd</span> (intern → employee), and completed the national <span style={{ color: "var(--color-text)" }} className="font-semibold">ISPR</span> program.
                     </p>
                   </div>
                 </div>
