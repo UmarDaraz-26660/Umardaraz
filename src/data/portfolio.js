@@ -120,7 +120,7 @@ export const deployLog = [
   { target: "pizzaghar.pk", host: "cPanel", status: "live" },
   { target: "raizahmedmuhammadtechnicalservicesllc.com", host: "cPanel", status: "live" },
   { target: "umardaraz.vercel.app", host: "vercel", status: "live" },
-  { target: "leadgen-ai", host: "Vercel + Railway", status: "live" },
+  { target: "lead-gen-ai-fyp.vercel.app", host: "Vercel + Aiven", status: "live" },
   { target: "PAK DECORES", host: "Vercel", status: "live" },
 ];
 
@@ -216,18 +216,18 @@ export const projects = [
     image: "/images/leadgen.webp",
     type: "Full Stack SaaS Platform · Final Year Project",
     tagline:
-      "End-to-end lead generation and email marketing SaaS — from scraping to campaign analytics.",
-    stack: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Auth0", "SMTP"],
-    live: null,
+      "Live B2B lead generation, email verification, and Gmail OAuth outreach SaaS — from Google Maps scraping to campaign analytics.",
+    stack: ["React 18", "TypeScript", "Node.js", "Express 5", "PostgreSQL", "Auth0", "Gmail API", "Stripe"],
+    live: "https://lead-gen-ai-fyp.vercel.app/",
     hasCaseStudy: true,
     summary:
-      "A full-stack lead generation and email marketing SaaS platform handling end-to-end workflows from lead capture to campaign delivery, with multi-tenant Auth0 authentication and per-user analytics.",
+      "A live, multi-tenant B2B lead generation and email outreach SaaS platform (BSSE Final Year Project) featuring parallel Google Maps scraping, MX/disposable email validation, Gmail API OAuth 2.0 campaigns with anti-spam pacing, trending hashtag discovery, Stripe billing, and unified activity analytics.",
     points: [
-      "Built a full-stack lead generation and email marketing SaaS platform handling end-to-end workflows from lead capture to campaign delivery.",
-      "Implemented Auth0-based authentication with user-specific data isolation and role management for secure multi-tenant access.",
-      "Developed lead scraping and enrichment modules that collect company details, emails, websites, and contact information at scale.",
-      "Engineered bulk/single email validation with MX record verification, disposable-email detection, and CSV upload support.",
-      "Created automated email campaign management with SMTP configuration, campaign tracking, and detailed reporting dashboards.",
+      "Built and deployed a responsive obsidian dark-mode SaaS platform (React 18, TypeScript, Tailwind CSS, shadcn/ui, Recharts) backed by Express 5 and Aiven PostgreSQL (SSL).",
+      "Implemented persistent Auth0 multi-tenant authentication with refresh tokens, per-user data isolation, display name profile settings, and a first-time Welcome onboarding flow.",
+      "Engineered parallel Google Maps lead scraping & website email extraction via SerpAPI alongside single/bulk email validation (MX records, disposable-domain checks, CSV uploads).",
+      "Integrated Gmail API OAuth 2.0 (HTTPS port 443) with encrypted token storage, gmail.send scope validation, and upgraded email sequences featuring 10s min delay, random jitter, batch caps, and per-recipient delivery logs.",
+      "Added a Trending Hashtag Generator (live suggestions & platform filters), unified Activity Reports, date/search-grouped CSV exports, Stripe Checkout webhooks, and Google API Privacy/Terms disclosures.",
     ],
   },
   {
