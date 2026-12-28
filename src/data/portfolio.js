@@ -125,8 +125,8 @@ export const deployLog = [
 ];
 
 export const projects = [
-
-  slug: "sbs-pos",
+  {
+    slug: "sbs-pos",
   name: "SBS POS — Saeed Battery Service",
   image: "/images/sbslogin.webp",
   type: "Full-Stack Battery Shop POS, Inventory & Accounting System",
