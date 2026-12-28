@@ -125,38 +125,38 @@ export const deployLog = [
 ];
 
 export const projects = [
-  {
-    slug: "sbs-pos",
-    name: "SBS POS — Saeed Battery Service",
-    image: "/images/sbslogin.webp",
-    type: "Full-Stack Battery Shop POS, Inventory & Accounting System",
-    tagline:
-      "Live production POS managing battery sales, acid & scrap stock, workshop charging slips, ledgers, and WhatsApp PDF invoicing.",
-    stack: ["React 19", "TypeScript", "Node.js", "Express.js", "Prisma", "MySQL", "Redis"],
-    live: "https://sbs-pos.vercel.app/#/dashboard",
-    hasCaseStudy: true,
-    summary:
-      "A cloud-hosted production POS and accounting platform built for Saeed Battery Service & Power Solution, featuring real-time inventory, acid & scrap tracking, charging slips, credit party ledgers, multi-wallet balances, counter privacy mode, and WhatsApp PDF sharing.",
-    points: [
-      "Engineered a full-stack React 19 + TypeScript and Node.js + Express + Prisma POS backed by TiDB Cloud MySQL and Upstash Redis sessions.",
-      "Built specialized modules for Sales, Purchases, Inventory, Acid stock (with per-litre cost tracking), Scrap battery buybacks, Workshop Charging slips, Expenses, and Labour wages.",
-      "Implemented Party credit ledgers, multi-wallet cash/bank tracking with negative-balance protection, PKT timezone handling, and a Dashboard Hide/Show privacy toggle for counter use.",
-      "Added client-side PDF generation (jsPDF + html2canvas) to share Sale Invoices, Charging Slips, and Party Statements directly to WhatsApp.",
-      "Deployed on Vercel + Render with a same-origin API proxy for seamless cross-browser session cookies and full JSON database backup/restore support.",
-    ],
+
+  slug: "sbs-pos",
+  name: "SBS POS — Saeed Battery Service",
+  image: "/images/sbslogin.webp",
+  type: "Full-Stack Battery Shop POS, Inventory & Accounting System",
+  tagline:
+  "Live production POS managing battery sales, acid & scrap stock, workshop charging slips, ledgers, and WhatsApp PDF invoicing.",
+  stack: ["React 19", "TypeScript", "Node.js", "Express.js", "Prisma", "MySQL", "Redis"],
+  live: "https://sbs-pos.vercel.app/#/dashboard",
+  hasCaseStudy: true,
+  summary:
+  "A cloud-hosted production POS and accounting platform built for Saeed Battery Service & Power Solution, featuring real-time inventory, acid & scrap tracking, charging slips, credit party ledgers, multi-wallet balances, counter privacy mode, and WhatsApp PDF sharing.",
+  points: [
+    "Engineered a full-stack React 19 + TypeScript and Node.js + Express + Prisma POS backed by TiDB Cloud MySQL and Upstash Redis sessions.",
+    "Built specialized modules for Sales, Purchases, Inventory, Acid stock (with per-litre cost tracking), Scrap battery buybacks, Workshop Charging slips, Expenses, and Labour wages.",
+    "Implemented Party credit ledgers, multi-wallet cash/bank tracking with negative-balance protection, PKT timezone handling, and a Dashboard Hide/Show privacy toggle for counter use.",
+    "Added client-side PDF generation (jsPDF + html2canvas) to share Sale Invoices, Charging Slips, and Party Statements directly to WhatsApp.",
+    "Deployed on Vercel + Render with a same-origin API proxy for seamless cross-browser session cookies and full JSON database backup/restore support.",
+  ],
   },
-  {
-    slug: "dar-e-arqam-portal",
+{
+  slug: "dar-e-arqam-portal",
     name: "Dar-e-Arqam School Portal",
-    image: "/images/darearqamlogin.webp",
-    type: "Multi-Branch School LMS & Academic ERP · Team Project (Ashtech Digital Solutions)",
-    tagline:
-      "Enterprise multi-branch school LMS, Academic ERP, HR/Payroll, and double-entry accounting across 4 role-based portals.",
+      image: "/images/darearqamlogin.webp",
+        type: "Multi-Branch School LMS & Academic ERP · Team Project (Ashtech Digital Solutions)",
+          tagline:
+  "Enterprise multi-branch school LMS, Academic ERP, HR/Payroll, and double-entry accounting across 4 role-based portals.",
     stack: ["React 18", "TypeScript", "Node.js", "Express.js", "MySQL 8.0", "Tailwind CSS", "JsPDF"],
-    live: null,
-    hasCaseStudy: true,
-    summary:
-      "Developed collaboratively as part of the Ashtech Digital Solutions engineering team for Dar-e-Arqam Schools — unifying Head Office Secretariat governance, campus-isolated Branch Admin ERP, Teacher classroom tools, and a Parent/Student portal with multi-child switching.",
+      live: null,
+        hasCaseStudy: true,
+          summary:
+  "Developed collaboratively as part of the Ashtech Digital Solutions engineering team for Dar-e-Arqam Schools — unifying Head Office Secretariat governance, campus-isolated Branch Admin ERP, Teacher classroom tools, and a Parent/Student portal with multi-child switching.",
     points: [
       "Collaborated on a 4-portal multi-tenant architecture (Head Office Secretariat, Branch Admin, Teacher, and Parent/Student) engineered for nationwide campus scale.",
       "Built full-stack features across React 18 + TypeScript and modular Node.js/Express REST APIs backed by MySQL 8.0 with idempotent startup auto-migrations.",
@@ -165,18 +165,18 @@ export const projects = [
       "Engineered official printable PDF and Excel reporting suites (including the Dar-e-Arqam School Evaluation Report and term report cards) using jsPDF and ExcelJS.",
     ],
   },
-  {
-    slug: "citrus-city-residencia",
+{
+  slug: "citrus-city-residencia",
     name: "Citrus City Residencia",
-    image: "/images/citrus-city.webp",
-    type: "Enterprise Real Estate ERP & Financial Management System",
-    tagline:
-      "A full-scale real estate ERP managing plot allotments, installment recovery, accounting, and transfers.",
+      image: "/images/citrus-city.webp",
+        type: "Enterprise Real Estate ERP & Financial Management System",
+          tagline:
+  "A full-scale real estate ERP managing plot allotments, installment recovery, accounting, and transfers.",
     stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "Cloudflare R2"],
-    live: "https://citrusfinanceportal.up.railway.app/login",
-    hasCaseStudy: true,
-    summary:
-      "An enterprise property management ERP built for Citrus City Residencia, featuring spatial plot inventory, dynamic installment schedules, double-entry accounting vouchers, maker-checker ownership transfers, and audit-logged operations.",
+      live: "https://citrusfinanceportal.up.railway.app/login",
+        hasCaseStudy: true,
+          summary:
+  "An enterprise property management ERP built for Citrus City Residencia, featuring spatial plot inventory, dynamic installment schedules, double-entry accounting vouchers, maker-checker ownership transfers, and audit-logged operations.",
     points: [
       "Architected and developed an enterprise Property Management ERP for Citrus City Residencia, centralizing spatial plot inventories, customer KYC, and multi-block records.",
       "Engineered customer registration with automated unique registration numbering, dynamic installment payment plan generation (monthly/quarterly/half-yearly), and document uploads.",
@@ -189,18 +189,18 @@ export const projects = [
 
 
 
-  {
-    slug: "citrus-pave",
+{
+  slug: "citrus-pave",
     name: "CitrusPave Management System",
-    image: "/images/pavlogin.webp",
-    type: "Paver Plant Manufacturing, Inventory & Accounting ERP · Ashtech Digital Solutions",
-    tagline:
-      "Offline-ready manufacturing, BOM batch production, inventory, and double-entry accounting ERP for a paver plant.",
+      image: "/images/pavlogin.webp",
+        type: "Paver Plant Manufacturing, Inventory & Accounting ERP · Ashtech Digital Solutions",
+          tagline:
+  "Offline-ready manufacturing, BOM batch production, inventory, and double-entry accounting ERP for a paver plant.",
     stack: ["React 18", "TypeScript", "Node.js", "Express.js", "Prisma", "SQLite", "Tailwind CSS"],
-    live: null,
-    hasCaseStudy: true,
-    summary:
-      "A portable, zero-install enterprise ERP developed at Ashtech Digital Solutions for Citrus Paver Plant — tracking raw material silos, BOM batch manufacturing, curing yard maturity, sales dispatches, payroll, and an immutable double-entry general ledger.",
+      live: null,
+        hasCaseStudy: true,
+          summary:
+  "A portable, zero-install enterprise ERP developed at Ashtech Digital Solutions for Citrus Paver Plant — tracking raw material silos, BOM batch manufacturing, curing yard maturity, sales dispatches, payroll, and an immutable double-entry general ledger.",
     points: [
       "Engineered a TypeScript monorepo ERP combining React 18, TanStack Query, Express.js, Prisma ORM, and embedded SQLite for zero-maintenance offline single-PC plant operation.",
       "Built the 4-stage plant production workflow covering Raw Materials Inward, BOM Press Production batches, Curing Yard tracking, and Site Dispatches with gate passes.",
@@ -210,18 +210,18 @@ export const projects = [
     ],
   },
 
-  {
-    slug: "leadgen-ai",
+{
+  slug: "leadgen-ai",
     name: "LeadGen AI",
-    image: "/images/leadgen.webp",
-    type: "Full Stack SaaS Platform · Final Year Project",
-    tagline:
-      "Live B2B lead generation, email verification, and Gmail OAuth outreach SaaS — from Google Maps scraping to campaign analytics.",
+      image: "/images/leadgen.webp",
+        type: "Full Stack SaaS Platform · Final Year Project",
+          tagline:
+  "Live B2B lead generation, email verification, and Gmail OAuth outreach SaaS — from Google Maps scraping to campaign analytics.",
     stack: ["React 18", "TypeScript", "Node.js", "Express 5", "PostgreSQL", "Auth0", "Gmail API", "Stripe"],
-    live: "https://lead-gen-ai-fyp.vercel.app/",
-    hasCaseStudy: true,
-    summary:
-      "A live, multi-tenant B2B lead generation and email outreach SaaS platform (BSSE Final Year Project) featuring parallel Google Maps scraping, MX/disposable email validation, Gmail API OAuth 2.0 campaigns with anti-spam pacing, trending hashtag discovery, Stripe billing, and unified activity analytics.",
+      live: "https://lead-gen-ai-fyp.vercel.app/",
+        hasCaseStudy: true,
+          summary:
+  "A live, multi-tenant B2B lead generation and email outreach SaaS platform (BSSE Final Year Project) featuring parallel Google Maps scraping, MX/disposable email validation, Gmail API OAuth 2.0 campaigns with anti-spam pacing, trending hashtag discovery, Stripe billing, and unified activity analytics.",
     points: [
       "Built and deployed a responsive obsidian dark-mode SaaS platform (React 18, TypeScript, Tailwind CSS, shadcn/ui, Recharts) backed by Express 5 and Aiven PostgreSQL (SSL).",
       "Implemented persistent Auth0 multi-tenant authentication with refresh tokens, per-user data isolation, display name profile settings, and a first-time Welcome onboarding flow.",
@@ -230,17 +230,17 @@ export const projects = [
       "Added a Trending Hashtag Generator (live suggestions & platform filters), unified Activity Reports, date/search-grouped CSV exports, Stripe Checkout webhooks, and Google API Privacy/Terms disclosures.",
     ],
   },
-  {
-    slug: "pizzaghar-pos",
+{
+  slug: "pizzaghar-pos",
     name: "PizzaGhar POS",
-    image: "/images/pizzaghar-pos2.webp",
-    type: "Restaurant Point of Sale System",
-    tagline: "A live production POS system managing orders, inventory, and billing.",
-    stack: ["React.js", "Node.js", "Express.js", "MySQL"],
-    live: "https://pizzaghar.pk",
-    hasCaseStudy: true,
-    summary:
-      "A full-stack restaurant POS system managing orders, inventory, and billing for a live production environment, with a responsive UI and real-time order status updates.",
+      image: "/images/pizzaghar-pos2.webp",
+        type: "Restaurant Point of Sale System",
+          tagline: "A live production POS system managing orders, inventory, and billing.",
+            stack: ["React.js", "Node.js", "Express.js", "MySQL"],
+              live: "https://pizzaghar.pk",
+                hasCaseStudy: true,
+                  summary:
+  "A full-stack restaurant POS system managing orders, inventory, and billing for a live production environment, with a responsive UI and real-time order status updates.",
     points: [
       "Developed a full-stack restaurant POS system managing orders, inventory, and billing for a live production environment.",
       "Built a responsive, mobile-friendly UI using React.js with real-time order status updates.",
@@ -248,18 +248,18 @@ export const projects = [
       "Deployed to production (pizzaghar.pk) with cPanel hosting and managed ongoing maintenance.",
     ],
   },
-  {
-    slug: "quran-learn",
+{
+  slug: "quran-learn",
     name: "Quran Learn",
-    image: "/images/QL.webp",
-    type: "Role-Based Quran Learning Management System",
-    tagline: "A full-stack LMS with dashboards for admins, teachers, students, and parents.",
-    stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "JWT Authentication"],
-    live: null,
-    github: "https://github.com/UmarDaraz-26660/Quran-Learn-Web-Application",
-    hasCaseStudy: true,
-    summary:
-      "A full-stack Quran Learning Management System with secure role-based access for Admins, Teachers, Students, and Parents, covering attendance, scheduling, results, and fee verification in one platform.",
+      image: "/images/QL.webp",
+        type: "Role-Based Quran Learning Management System",
+          tagline: "A full-stack LMS with dashboards for admins, teachers, students, and parents.",
+            stack: ["React.js", "Node.js", "Express.js", "MySQL", "Tailwind CSS", "JWT Authentication"],
+              live: null,
+                github: "https://github.com/UmarDaraz-26660/Quran-Learn-Web-Application",
+                  hasCaseStudy: true,
+                    summary:
+  "A full-stack Quran Learning Management System with secure role-based access for Admins, Teachers, Students, and Parents, covering attendance, scheduling, results, and fee verification in one platform.",
     points: [
       "Developed a full-stack Quran Learning Management System with secure role-based access for Admins, Teachers, Students, and Parents.",
       "Implemented JWT authentication, bcrypt password encryption, and role-based authorization for secure user management.",
@@ -267,17 +267,17 @@ export const projects = [
       "Designed RESTful APIs and an optimized MySQL database, with a responsive React.js and Tailwind CSS interface using reusable components.",
     ],
   },
-  {
-    slug: "raiz-ahmed-technical-services",
+{
+  slug: "raiz-ahmed-technical-services",
     name: "Riaz Ahmad Muhammad Technical Services LLC",
-    image: "/images/riazahmad.webp",
-    type: "Corporate Website",
-    tagline: "Professional corporate website for a UAE-based technical services company.",
-    stack: ["React.js", "Tailwind CSS", "Node.js"],
-    live: "https://www.raizahmedmuhammadtechnicalservicesllc.com/",
-    hasCaseStudy: false,
-    summary:
-      "Designed and developed a modern corporate website for Riaz Ahmad Muhammad Technical Services LLC, showcasing the company's technical expertise, service offerings, and completed projects while strengthening its online presence.",
+      image: "/images/riazahmad.webp",
+        type: "Corporate Website",
+          tagline: "Professional corporate website for a UAE-based technical services company.",
+            stack: ["React.js", "Tailwind CSS", "Node.js"],
+              live: "https://www.raizahmedmuhammadtechnicalservicesllc.com/",
+                hasCaseStudy: false,
+                  summary:
+  "Designed and developed a modern corporate website for Riaz Ahmad Muhammad Technical Services LLC, showcasing the company's technical expertise, service offerings, and completed projects while strengthening its online presence.",
     points: [
       "Designed and developed a modern corporate website for Riaz Ahmad Muhammad Technical Services LLC, showcasing the company's technical expertise, service offerings, and completed projects while strengthening its online presence.",
       "Built a clean and responsive multi-page website highlighting technical services including HVAC, plumbing, electrical, tiling, false ceiling, painting, and maintenance solutions.",
@@ -285,17 +285,17 @@ export const projects = [
       "Optimized performance and SEO through efficient component architecture, image optimization, lazy loading, and structured content for improved search visibility.",
     ],
   },
-  {
-    slug: "pak-decores",
+{
+  slug: "pak-decores",
     name: "Pak Decores",
-    image: "/images/pak-decores.webp",
-    type: "Business Website · Luxury Interior & Furniture Manufacturer",
-    tagline: "A brand showcase site for a luxury interior and furniture manufacturer.",
-    stack: ["React.js", "Tailwind CSS"],
-    live: "https://frontend-omega-cyan-93.vercel.app/",
-    hasCaseStudy: false,
-    summary:
-      "Designed and built a business website for a luxury interior and furniture manufacturer, showcasing product lines and brand identity with a clean, premium-feeling interface.",
+      image: "/images/pak-decores.webp",
+        type: "Business Website · Luxury Interior & Furniture Manufacturer",
+          tagline: "A brand showcase site for a luxury interior and furniture manufacturer.",
+            stack: ["React.js", "Tailwind CSS"],
+              live: "https://frontend-omega-cyan-93.vercel.app/",
+                hasCaseStudy: false,
+                  summary:
+  "Designed and built a business website for a luxury interior and furniture manufacturer, showcasing product lines and brand identity with a clean, premium-feeling interface.",
     points: [
       "Designed and built a business website for a luxury interior and furniture manufacturer, showcasing product lines and brand identity with a clean, premium-feeling interface.",
       "Built a responsive React.js frontend styled with Tailwind CSS for consistent presentation across devices.",
@@ -303,17 +303,17 @@ export const projects = [
       "Optimized page performance and navigation for a smooth browsing experience.",
     ],
   },
-  {
-    slug: "personal-portfolio",
+{
+  slug: "personal-portfolio",
     name: "Personal Developer Portfolio",
-    image: "/images/portfolio.webp",
-    type: "Personal Portfolio Website · Developer Work",
-    tagline: "A premium dark-mode developer portfolio built with React and Framer Motion.",
-    stack: ["React.js", "Vite", "Tailwind CSS", "Framer Motion"],
-    live: "https://umardaraz.vercel.app/",
-    hasCaseStudy: false,
-    summary:
-      "Designed and developed a fully responsive personal portfolio SPA showcasing projects, skills, and experience with advanced animations and a developer-themed aesthetic.",
+      image: "/images/portfolio.webp",
+        type: "Personal Portfolio Website · Developer Work",
+          tagline: "A premium dark-mode developer portfolio built with React and Framer Motion.",
+            stack: ["React.js", "Vite", "Tailwind CSS", "Framer Motion"],
+              live: "https://umardaraz.vercel.app/",
+                hasCaseStudy: false,
+                  summary:
+  "Designed and developed a fully responsive personal portfolio SPA showcasing projects, skills, and experience with advanced animations and a developer-themed aesthetic.",
     points: [
       "Designed and developed a fully responsive personal portfolio SPA to showcase projects, skills, and professional experience with a premium dark-mode UI and developer-themed aesthetic.",
       "Built a multi-route application using React Router v6 with dedicated case study pages for production projects.",
